@@ -3,10 +3,10 @@
   "files": [
     {
       "path": ".gitattributes",
-      "sha256": "e6e0bacfcb40ee7828b37b6c5567287ea96b1b8bf9756a680dbe5a59ecc099c1"
+      "sha256": "d711b6ba64c7208f3059111e2a74a2453348584bef1fec237198ad08befe28b9"
     },
     {
-      "path": ".github\\workflows\\release.yml",
+      "path": ".github/workflows/release.yml",
       "sha256": "941f49c75952d7f07b7615715737fc4730799cb64e2da265c7e0dece9a9bac66"
     },
     {
@@ -66,263 +66,263 @@
       "sha256": "63f645490d56c62f50e9310cd268b79530f67ea467e5cce1f66724110280ae6a"
     },
     {
-      "path": "docs\\CREDITS.md",
+      "path": "docs/CREDITS.md",
       "sha256": "29ba435dbe311fcab171422ab2bf4fccaca509855176512102dd9aef1abfa1bc"
     },
     {
-      "path": "docs\\showcase\\README.md",
+      "path": "docs/showcase/README.md",
       "sha256": "047d4fc49e125969c797da4033efa524693122cf2bf7a2a95c814a0cab6e3f7d"
     },
     {
-      "path": "docs\\showcase\\detail-composer.jpg",
+      "path": "docs/showcase/detail-composer.jpg",
       "sha256": "baded89b2df4460ff1644e14824907653213eee246c93fbc699d928eb8056ccf"
     },
     {
-      "path": "docs\\showcase\\detail-composer.svg",
+      "path": "docs/showcase/detail-composer.svg",
       "sha256": "71ac4e21f48680f2e01b9f2055ed021a7db41575eff7920ef472eaaf8f710c7d"
     },
     {
-      "path": "docs\\showcase\\detail-context.jpg",
+      "path": "docs/showcase/detail-context.jpg",
       "sha256": "16c9a7bd2defa1d327936025ef4cf0664f8601198518a18ae3af78bb58afd4fd"
     },
     {
-      "path": "docs\\showcase\\detail-context.svg",
+      "path": "docs/showcase/detail-context.svg",
       "sha256": "68a9ab881fde46cb5798067e839340e96767150a72c28019c6149a8ad89db5a6"
     },
     {
-      "path": "docs\\showcase\\detail-cost.jpg",
+      "path": "docs/showcase/detail-cost.jpg",
       "sha256": "1798b8dbc83de3e90a78b4590f7eee5f1632cfeb0cfa1668efe28517d20d0830"
     },
     {
-      "path": "docs\\showcase\\detail-cost.svg",
+      "path": "docs/showcase/detail-cost.svg",
       "sha256": "b5fbf2395426c808058f421360837f01eb5670c22353b39f280c45eb949472c0"
     },
     {
-      "path": "docs\\showcase\\detail-flow.jpg",
+      "path": "docs/showcase/detail-flow.jpg",
       "sha256": "451d94d184928c8c91edd652bc2e1c776ba457f16196d5048fc5597c3ad60e7b"
     },
     {
-      "path": "docs\\showcase\\detail-flow.svg",
+      "path": "docs/showcase/detail-flow.svg",
       "sha256": "aabeba3f8d97c4f0c37df8756b074b0e0540dbade3a077bea81d2b0570a335c5"
     },
     {
-      "path": "docs\\showcase\\detail-limits.jpg",
+      "path": "docs/showcase/detail-limits.jpg",
       "sha256": "d03f008b8a3c3691bd306adedf1ce2465d21e6156c4e69ef6dfbde57ca502ff7"
     },
     {
-      "path": "docs\\showcase\\detail-limits.svg",
+      "path": "docs/showcase/detail-limits.svg",
       "sha256": "49f54756307213bd9980bfe2e6ddbdb1010e37992728642a8965eb5fea17ec36"
     },
     {
-      "path": "docs\\showcase\\detail-picker.jpg",
+      "path": "docs/showcase/detail-picker.jpg",
       "sha256": "20eb1b7e4553e54569dcbe4a67bb26d7f4672bcbb8687a8e0f3fa481749f756c"
     },
     {
-      "path": "docs\\showcase\\detail-picker.svg",
+      "path": "docs/showcase/detail-picker.svg",
       "sha256": "6334db452efbb23bf55fed4009fe9be1cdbad0b9e12f88b6ce747af87c1a1f9e"
     },
     {
-      "path": "docs\\showcase\\detail-quota.jpg",
+      "path": "docs/showcase/detail-quota.jpg",
       "sha256": "25664d55c7d044f824989c0e27287ac84e5536b0d174cfc7404a66236d67c97c"
     },
     {
-      "path": "docs\\showcase\\detail-quota.svg",
+      "path": "docs/showcase/detail-quota.svg",
       "sha256": "d03527a0738115bd4ea70c5b7fab2cf1297a2fac2edc515fa285e18dbb88405e"
     },
     {
-      "path": "docs\\showcase\\detail-responsive.jpg",
+      "path": "docs/showcase/detail-responsive.jpg",
       "sha256": "a9407b3ac24835f0ded950536ff234ec58d9e61ea8a38eddad2c9d7c37946397"
     },
     {
-      "path": "docs\\showcase\\detail-responsive.svg",
+      "path": "docs/showcase/detail-responsive.svg",
       "sha256": "35828b7505ca96319cde160db3ba9761e2dd975c47b7dc2887a194a33033a7ea"
     },
     {
-      "path": "docs\\showcase\\detail-token.jpg",
+      "path": "docs/showcase/detail-token.jpg",
       "sha256": "2477c6a519947e7c9f2b120e986983e9d9f2bcadf2f9981d888a4ce51dfd481f"
     },
     {
-      "path": "docs\\showcase\\detail-token.svg",
+      "path": "docs/showcase/detail-token.svg",
       "sha256": "301b034df1aab6c9dff82137021ebec06a18d7cf935e23c8afe8d01f76895e48"
     },
     {
-      "path": "docs\\showcase\\hero-overview.jpg",
+      "path": "docs/showcase/hero-overview.jpg",
       "sha256": "a388415be7a3b347aa0e2b9011f3734fe1c7dd5e036d672c9fd3ea98b25019d3"
     },
     {
-      "path": "docs\\showcase\\hero-overview.svg",
+      "path": "docs/showcase/hero-overview.svg",
       "sha256": "5477bc85bcb4fa5cbb704ded9bc9efe3f0c9cfec768328fee357ba2b337f63a5"
     },
     {
-      "path": "docs\\showcase\\hero-strip.jpg",
+      "path": "docs/showcase/hero-strip.jpg",
       "sha256": "aa5136fb655c35a7476131fd3d3f1ee816716be1fe11b20f2351ae5bb9012bdb"
     },
     {
-      "path": "docs\\showcase\\hero-strip.svg",
+      "path": "docs/showcase/hero-strip.svg",
       "sha256": "5d5582b7c616f7da12b97c66bad7417eaaad88f15991fc8440945c638cc8b7da"
     },
     {
-      "path": "docs\\showcase\\hero-usage.jpg",
+      "path": "docs/showcase/hero-usage.jpg",
       "sha256": "5357358b64647de131acaaa44a9b37b0b7f9e49b81dd9027b41aeba68b97672b"
     },
     {
-      "path": "docs\\showcase\\hero-usage.svg",
+      "path": "docs/showcase/hero-usage.svg",
       "sha256": "81bca1329f34fa807bd03f75b531a9a32d756a76ffcd7dc49731e06e1840e11f"
     },
     {
-      "path": "docs\\showcase\\overview-map.jpg",
+      "path": "docs/showcase/overview-map.jpg",
       "sha256": "d3a970be9ac8a51f9948fb3b1da517460e474736ce67fe4feb21894777d492be"
     },
     {
-      "path": "docs\\showcase\\overview-map.svg",
+      "path": "docs/showcase/overview-map.svg",
       "sha256": "44e080efdb84a27afc5affd2a0f61dab65dd764258f94b6aae64cef3849a1737"
     },
     {
-      "path": "licenses\\Leobai03-MIT.txt",
+      "path": "licenses/Leobai03-MIT.txt",
       "sha256": "65bbe4b9d44133d38356f4f87e5c587562b4bfb28051de09c2590f20b2af6ac8"
     },
     {
-      "path": "licenses\\T3-Code-MIT.txt",
+      "path": "licenses/T3-Code-MIT.txt",
       "sha256": "935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43"
     },
     {
-      "path": "licenses\\dependencies\\@babel__runtime\\LICENSE",
+      "path": "licenses/dependencies/@babel__runtime/LICENSE",
       "sha256": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
     },
     {
-      "path": "licenses\\dependencies\\@base-ui__react\\LICENSE",
+      "path": "licenses/dependencies/@base-ui__react/LICENSE",
       "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
     },
     {
-      "path": "licenses\\dependencies\\@base-ui__utils\\LICENSE",
+      "path": "licenses/dependencies/@base-ui__utils/LICENSE",
       "sha256": "07fc1b39d69d14bc7d40482a628f47226258eb01265db68ae684944b916beb2a"
     },
     {
-      "path": "licenses\\dependencies\\@floating-ui__core\\LICENSE",
+      "path": "licenses/dependencies/@floating-ui__core/LICENSE",
       "sha256": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
     },
     {
-      "path": "licenses\\dependencies\\@floating-ui__dom\\LICENSE",
+      "path": "licenses/dependencies/@floating-ui__dom/LICENSE",
       "sha256": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
     },
     {
-      "path": "licenses\\dependencies\\@floating-ui__react-dom\\LICENSE",
+      "path": "licenses/dependencies/@floating-ui__react-dom/LICENSE",
       "sha256": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
     },
     {
-      "path": "licenses\\dependencies\\@floating-ui__utils\\LICENSE",
+      "path": "licenses/dependencies/@floating-ui__utils/LICENSE",
       "sha256": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
     },
     {
-      "path": "licenses\\dependencies\\@jridgewell__gen-mapping\\LICENSE",
+      "path": "licenses/dependencies/@jridgewell__gen-mapping/LICENSE",
       "sha256": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
     },
     {
-      "path": "licenses\\dependencies\\@jridgewell__remapping\\LICENSE",
+      "path": "licenses/dependencies/@jridgewell__remapping/LICENSE",
       "sha256": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
     },
     {
-      "path": "licenses\\dependencies\\@jridgewell__resolve-uri\\LICENSE",
+      "path": "licenses/dependencies/@jridgewell__resolve-uri/LICENSE",
       "sha256": "b8778b155bfde5a28b023a558753c0fa058a52bb9de35c343c250be1bbcdedab"
     },
     {
-      "path": "licenses\\dependencies\\@jridgewell__sourcemap-codec\\LICENSE",
+      "path": "licenses/dependencies/@jridgewell__sourcemap-codec/LICENSE",
       "sha256": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
     },
     {
-      "path": "licenses\\dependencies\\@jridgewell__trace-mapping\\LICENSE",
+      "path": "licenses/dependencies/@jridgewell__trace-mapping/LICENSE",
       "sha256": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c"
     },
     {
-      "path": "licenses\\dependencies\\@tailwindcss__node\\LICENSE",
+      "path": "licenses/dependencies/@tailwindcss__node/LICENSE",
       "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
     },
     {
-      "path": "licenses\\dependencies\\class-variance-authority\\LICENSE",
+      "path": "licenses/dependencies/class-variance-authority/LICENSE",
       "sha256": "0ccbf956cffc8dcf515809433cb5242ee67c94513d46e48c261d68d0880de406"
     },
     {
-      "path": "licenses\\dependencies\\clsx\\license",
+      "path": "licenses/dependencies/clsx/license",
       "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97"
     },
     {
-      "path": "licenses\\dependencies\\detect-libc\\LICENSE",
+      "path": "licenses/dependencies/detect-libc/LICENSE",
       "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
     },
     {
-      "path": "licenses\\dependencies\\enhanced-resolve\\LICENSE",
+      "path": "licenses/dependencies/enhanced-resolve/LICENSE",
       "sha256": "9068a8782d2fb4c6e432cfa25334efa56f722822180570802bf86e71b6003b1e"
     },
     {
-      "path": "licenses\\dependencies\\esbuild\\LICENSE.md",
+      "path": "licenses/dependencies/esbuild/LICENSE.md",
       "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
     },
     {
-      "path": "licenses\\dependencies\\graceful-fs\\LICENSE.md",
+      "path": "licenses/dependencies/graceful-fs/LICENSE.md",
       "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
     },
     {
-      "path": "licenses\\dependencies\\jiti\\LICENSE",
+      "path": "licenses/dependencies/jiti/LICENSE",
       "sha256": "46231df5a7733c3f52f11b71f3df61813007745b62b09031acfb45fb42d75082"
     },
     {
-      "path": "licenses\\dependencies\\lightningcss-win32-x64-msvc\\LICENSE",
+      "path": "licenses/dependencies/lightningcss-win32-x64-msvc/LICENSE",
       "sha256": "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e"
     },
     {
-      "path": "licenses\\dependencies\\lightningcss\\LICENSE",
+      "path": "licenses/dependencies/lightningcss/LICENSE",
       "sha256": "5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e"
     },
     {
-      "path": "licenses\\dependencies\\lucide-react\\LICENSE",
+      "path": "licenses/dependencies/lucide-react/LICENSE",
       "sha256": "668dcc52803480e0a026b31140a4cae668772663cd764e5991d252eef03f98db"
     },
     {
-      "path": "licenses\\dependencies\\magic-string\\LICENSE",
+      "path": "licenses/dependencies/magic-string/LICENSE",
       "sha256": "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
     },
     {
-      "path": "licenses\\dependencies\\react-dom\\LICENSE",
+      "path": "licenses/dependencies/react-dom/LICENSE",
       "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
     },
     {
-      "path": "licenses\\dependencies\\react\\LICENSE",
+      "path": "licenses/dependencies/react/LICENSE",
       "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
     },
     {
-      "path": "licenses\\dependencies\\reselect\\LICENSE",
+      "path": "licenses/dependencies/reselect/LICENSE",
       "sha256": "e98047a5dee068b33f82e8c4b7a63037b5108c93393198efd4097753004af5dd"
     },
     {
-      "path": "licenses\\dependencies\\scheduler\\LICENSE",
+      "path": "licenses/dependencies/scheduler/LICENSE",
       "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
     },
     {
-      "path": "licenses\\dependencies\\source-map-js\\LICENSE",
+      "path": "licenses/dependencies/source-map-js/LICENSE",
       "sha256": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd"
     },
     {
-      "path": "licenses\\dependencies\\tailwind-merge\\LICENSE.md",
+      "path": "licenses/dependencies/tailwind-merge/LICENSE.md",
       "sha256": "d4c70c7ce38cea8778f0aed3fc0bef0a9dbd27f13bd8b6773cbd6d37941971e5"
     },
     {
-      "path": "licenses\\dependencies\\tailwindcss\\LICENSE",
+      "path": "licenses/dependencies/tailwindcss/LICENSE",
       "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
     },
     {
-      "path": "licenses\\dependencies\\tapable\\LICENSE",
+      "path": "licenses/dependencies/tapable/LICENSE",
       "sha256": "824ef6c33ae5ecbbab65d37f2b37da2bfc81d76cf7676ec0f59d00a0a38bdb75"
     },
     {
-      "path": "licenses\\dependencies\\typescript\\LICENSE.txt",
+      "path": "licenses/dependencies/typescript/LICENSE.txt",
       "sha256": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47"
     },
     {
-      "path": "licenses\\dependencies\\use-sync-external-store\\LICENSE",
+      "path": "licenses/dependencies/use-sync-external-store/LICENSE",
       "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
     },
     {
-      "path": "licenses\\dependency-inventory.json",
+      "path": "licenses/dependency-inventory.json",
       "sha256": "a7aae56f94e65f4dcc5a4d26d48f9f5ec5bd99d1e618ee09c076a3bc9d65f076"
     },
     {
@@ -330,259 +330,259 @@
       "sha256": "dd7c631543ff67ab9efd6c731360ef4b56844c9bbcad9b03a9a66053af2d3cdb"
     },
     {
-      "path": "payload\\assets\\ProviderModelPicker-l8c5zbMp.js",
+      "path": "payload/assets/ProviderModelPicker-l8c5zbMp.js",
       "sha256": "f77bb90da88d02c8e51599484067aca1a1c9e2448eb3d7630d96fc849364af12"
     },
     {
-      "path": "payload\\assets\\ThreadRouteView-CBonv_3i.js",
+      "path": "payload/assets/ThreadRouteView-CBonv_3i.js",
       "sha256": "b26db1c11c706994bdfea23be9985ad6a1ecb4bb58a829dc0936accacc1d037f"
     },
     {
-      "path": "payload\\assets\\UsageLimits-Dc1W_G1R.js",
+      "path": "payload/assets/UsageLimits-Dc1W_G1R.js",
       "sha256": "c440755292e71880063f78abe265a3cc9c37086e7919ab1461bcf81e8c6b2229"
     },
     {
-      "path": "payload\\assets\\_chat.usage-BSWBO1eQ.js",
+      "path": "payload/assets/_chat.usage-BSWBO1eQ.js",
       "sha256": "5e8c2356b43d514529be67c0c7eaa087ad7781d5f369c791a53e35de8dffd081"
     },
     {
-      "path": "payload\\assets\\runtime-BWxaqwn7.js",
+      "path": "payload/assets/runtime-BWxaqwn7.js",
       "sha256": "77f55f9b390d7cc936b1a93d657e61cd59225f47ec102409947b318a176c5df3"
     },
     {
-      "path": "payload\\assets\\t3-original-runtime.js",
+      "path": "payload/assets/t3-original-runtime.js",
       "sha256": "ca8b90a8c4f2ecf8adb405c25fd43b28d5590943baf7e61ebc913e457f7eec89"
     },
     {
-      "path": "payload\\assets\\t3-original-source.css",
+      "path": "payload/assets/t3-original-source.css",
       "sha256": "45ac47a38dc3921d9f2b0213db4366ed8d327084067534de7cf3c5943924c18b"
     },
     {
-      "path": "payload\\assets\\t3-original-telemetry.js",
+      "path": "payload/assets/t3-original-telemetry.js",
       "sha256": "583e2257f73b9d5a0ee0c2915da90c84ea84e8dc9e4b09747dbfbe628c3c19c7"
     },
     {
-      "path": "payload\\assets\\usageFormat-cavPL54A.js",
+      "path": "payload/assets/usageFormat-cavPL54A.js",
       "sha256": "b996e0bca341407c071e912d0990919465b8de82d29d8902ea859bb654bb9f95"
     },
     {
-      "path": "payload\\index.html",
+      "path": "payload/index.html",
       "sha256": "7fa9cb18b79c68b0d9fc87097bbdee352ade6b3e3db5f9b12ad18772aac3d9c8"
     },
     {
-      "path": "payload\\manifest.json",
+      "path": "payload/manifest.json",
       "sha256": "41fb591d235ae3652d13a12406e85108566754bfd559a2007031576036931f2c"
     },
     {
-      "path": "src\\context-locale-zh.mjs",
+      "path": "src/context-locale-zh.mjs",
       "sha256": "337d8f490574002ac36f0cf338ee7164987edc0a48eb3bf9b104ee6471d05e06"
     },
     {
-      "path": "src\\native-quota-boundary.mjs",
+      "path": "src/native-quota-boundary.mjs",
       "sha256": "e8be96bd013dc2bad74f9e47bc7f1d56d2934c3ed379fd6b1cfabd3637134db8"
     },
     {
-      "path": "src\\native-telemetry-bridge.mjs",
+      "path": "src/native-telemetry-bridge.mjs",
       "sha256": "96312960d3e548c5986bd69bd0c832347147d47e789c6755b30ba25f9620cc03"
     },
     {
-      "path": "src\\original-composer-012-entry.jsx",
+      "path": "src/original-composer-012-entry.jsx",
       "sha256": "60545552900d73df975a4616a3881e7d0f1ad65baf23d27524d915b976be9d46"
     },
     {
-      "path": "src\\original-composer-013-entry.jsx",
+      "path": "src/original-composer-013-entry.jsx",
       "sha256": "7b898774e4cfb783d6a8d1b9a6ccaa1c7b28105837456861e468837c28eee76e"
     },
     {
-      "path": "src\\original-runtime-entry.mjs",
+      "path": "src/original-runtime-entry.mjs",
       "sha256": "d5cc024c175c384fe41a8e47e2f5f18072424d413e0ab8ea63222399cb998f30"
     },
     {
-      "path": "src\\original-summary-props.mjs",
+      "path": "src/original-summary-props.mjs",
       "sha256": "6aafb242a22e35812042b2cf01a6fda783787bb617ed69dc4b01a77222221e0b"
     },
     {
-      "path": "src\\quota-locale-zh.mjs",
+      "path": "src/quota-locale-zh.mjs",
       "sha256": "ae2e33672b630e0a2e8620067524d4f2298238e0e55e2ea39ec34a2db508231e"
     },
     {
-      "path": "src\\quota-overview.css",
+      "path": "src/quota-overview.css",
       "sha256": "5f0e7dcf25b9678d8d17af2a1b781279df6dcc9d84778b25998ec32b17433d14"
     },
     {
-      "path": "src\\source-currency-store.mjs",
+      "path": "src/source-currency-store.mjs",
       "sha256": "69548be8d4fde5e3266b525fa12e69364883d754cead722aa5e917a93d2ee76d"
     },
     {
-      "path": "tests\\native-012-port.test.mjs",
+      "path": "tests/native-012-port.test.mjs",
       "sha256": "20a3b7948a392bfa766e4f6994fe155ef7a29266caae93c2e95f88beb307f935"
     },
     {
-      "path": "tests\\native-013-port.test.mjs",
+      "path": "tests/native-013-port.test.mjs",
       "sha256": "2443db1fe64eeae819db9a3822c8eb61ac2e3f11341e209ec9ae559a8afccd8d"
     },
     {
-      "path": "tests\\patch-policy.test.mjs",
+      "path": "tests/patch-policy.test.mjs",
       "sha256": "e0ecaea33b2685d29719d3714d24e22a9c9a0d0f3f2f5ed9cc0d40506c78f14f"
     },
     {
-      "path": "tools\\asar.mjs",
+      "path": "tools/asar.mjs",
       "sha256": "6145b91ed0a0d47c94dad1a24fb71942f11b0309457a7e9cab97d376d81cfa10"
     },
     {
-      "path": "tools\\audit-native-012-stage.mjs",
+      "path": "tools/audit-native-012-stage.mjs",
       "sha256": "87812b59c4b3a73196153582fd10e8380fd83e8fcdd5816513d133852bac252b"
     },
     {
-      "path": "tools\\audit-native-013-stage.mjs",
+      "path": "tools/audit-native-013-stage.mjs",
       "sha256": "010c416968f48b2d75a3bbae0030832fa43eab7ba819bcc1376db30097371dca"
     },
     {
-      "path": "tools\\build-native-012-source.mjs",
+      "path": "tools/build-native-012-source.mjs",
       "sha256": "f5facf316700c5e2518afc43b556f1bb429d80c7c22fc0ad92ceb5c9b51fdfde"
     },
     {
-      "path": "tools\\build-native-013-source.mjs",
+      "path": "tools/build-native-013-source.mjs",
       "sha256": "92b43c3207a90f0c7acd70776f1feb0e4e8227f5c2350817dd5355608f7e09ef"
     },
     {
-      "path": "tools\\extract-native-012.mjs",
+      "path": "tools/extract-native-012.mjs",
       "sha256": "13f0b991b64aae8dab0a0b13dbac37807377cc473116a3fc5025a76936a16283"
     },
     {
-      "path": "tools\\extract-native-013.mjs",
+      "path": "tools/extract-native-013.mjs",
       "sha256": "2b61715d3f3c6404a2cb56a3e246eb2a6f8e99c8952a8cdc9efd99ae20545f61"
     },
     {
-      "path": "tools\\install.ps1",
+      "path": "tools/install.ps1",
       "sha256": "a5ad592e827a3fa5ac33e7f21be82837cf20c5eaf6b0ae5b29d5b9de9f3d96e9"
     },
     {
-      "path": "tools\\native-012-input-pins.json",
+      "path": "tools/native-012-input-pins.json",
       "sha256": "ebcdd9c184649d88d68b2d689754d2d2a44c8c7231d42fa13cc34dfd1526170d"
     },
     {
-      "path": "tools\\native-013-input-pins.json",
+      "path": "tools/native-013-input-pins.json",
       "sha256": "86d3643f4e77c4c4e633a40f2fa6e1073444989699c42a078e0fd3f7bac61c58"
     },
     {
-      "path": "tools\\native-quota-012-port.mjs",
+      "path": "tools/native-quota-012-port.mjs",
       "sha256": "8c21d7bb1e8103dd211896a63faca5d198339eaf352d5a090d2e282da5aa469f"
     },
     {
-      "path": "tools\\native-upstream-adapters.mjs",
+      "path": "tools/native-upstream-adapters.mjs",
       "sha256": "f8a10d020572176b43663a2399e7399c55313fa4b8fad5d44e9a4809f328e7b2"
     },
     {
-      "path": "tools\\patch-policy.mjs",
+      "path": "tools/patch-policy.mjs",
       "sha256": "04b8c5e9d0a21a751297808c1d4228c608094364250e6fa290b0fe10b272daca"
     },
     {
-      "path": "tools\\patch.mjs",
+      "path": "tools/patch.mjs",
       "sha256": "86754ce7aafcd32d92ba4ca125a3e58dca9a97554fa19732d6fbab01ff085b8d"
     },
     {
-      "path": "tools\\probe-upstream.mjs",
+      "path": "tools/probe-upstream.mjs",
       "sha256": "0e142dd2ca732def67d40acb306c99d3bf4ded6d073a28d9556bb762fa3a8f74"
     },
     {
-      "path": "tools\\select-source.mjs",
+      "path": "tools/select-source.mjs",
       "sha256": "348e006da7db5cd19957dddc08b6f1ee12229483a10ec7f07ea5245b74e8174c"
     },
     {
-      "path": "tools\\showcase\\build-showcase.mjs",
+      "path": "tools/showcase/build-showcase.mjs",
       "sha256": "c668f420e67c591e0214f059a99c78171eb560de78dfb0c142830e001976fd53"
     },
     {
-      "path": "tools\\showcase\\png-to-jpg.py",
+      "path": "tools/showcase/png-to-jpg.py",
       "sha256": "0a4b2780c941e08313a12e378338dbd470d9fb92f8ce9394a237a60cbf507c1f"
     },
     {
-      "path": "tools\\showcase\\render-scenes.mjs",
+      "path": "tools/showcase/render-scenes.mjs",
       "sha256": "f6ba0537d282a0b2e4a029b6cfb2a8c999308e2dc53d0a44d1deedbdacaa26e5"
     },
     {
-      "path": "tools\\showcase\\showcase-lib.mjs",
+      "path": "tools/showcase/showcase-lib.mjs",
       "sha256": "e649fa1cb3e5417ef283bf9d38b2c2463855de02127752d24de25a3074da0125"
     },
     {
-      "path": "tools\\source-0.1.12-port.mjs",
+      "path": "tools/source-0.1.12-port.mjs",
       "sha256": "79abf9e2b94d70bf63f4ee6b02bf3129b66e1cc4e4390534bba29886cd8588e3"
     },
     {
-      "path": "tools\\source-0.1.13-port.mjs",
+      "path": "tools/source-0.1.13-port.mjs",
       "sha256": "d673105da6439735d7b376f856560f34366e77fc1dc0cee135261d8000ed4e06"
     },
     {
-      "path": "tools\\source-context-locale-port.mjs",
+      "path": "tools/source-context-locale-port.mjs",
       "sha256": "e6becdac9f065439b20824e38d851e994cb2d4cfd2129ba786f23def339ab77e"
     },
     {
-      "path": "tools\\source-cost-012-port.mjs",
+      "path": "tools/source-cost-012-port.mjs",
       "sha256": "c9815479b9b2a45450c711c3f327819a11455ee65e29917f7c87998e6cadfb89"
     },
     {
-      "path": "tools\\source-cost-013-port.mjs",
+      "path": "tools/source-cost-013-port.mjs",
       "sha256": "cd07d18478065567f63a7a12add175839e1683b866600bc9590dcf8fc82b0dd1"
     },
     {
-      "path": "tools\\source-cost-port.mjs",
+      "path": "tools/source-cost-port.mjs",
       "sha256": "2d4acf60b3900df6c4d0860c58b17bee7463dd6221b9c9d6dfe05d53f09feaa2"
     },
     {
-      "path": "tools\\source-format-013-port.mjs",
+      "path": "tools/source-format-013-port.mjs",
       "sha256": "81add278d28a5c51def97013f9715a37268725848a8423c5e45284506f47a9f0"
     },
     {
-      "path": "tools\\source-native-css.mjs",
+      "path": "tools/source-native-css.mjs",
       "sha256": "7dc51e07630382c6ce0b2c3200768ccecdfdb7fc5585d20ecae9ce333109f777"
     },
     {
-      "path": "tools\\source-quota-locale-port.mjs",
+      "path": "tools/source-quota-locale-port.mjs",
       "sha256": "81e28a37a364a996974efdebcc0fe729a1bb3889af188583788f7e48b34b4c2b"
     },
     {
-      "path": "tools\\source-quota-window-label.mjs",
+      "path": "tools/source-quota-window-label.mjs",
       "sha256": "80dff0f8b768e68e0f34966568e8521de259ab9c16b03de3cd8b01a5f47efbc3"
     },
     {
-      "path": "tools\\source-runtime-parts.mjs",
+      "path": "tools/source-runtime-parts.mjs",
       "sha256": "1ae2433e9587893ac547c7236631f608cd3605b0b9e025ed9c94587047ae7c82"
     },
     {
-      "path": "tools\\source-summary-port.mjs",
+      "path": "tools/source-summary-port.mjs",
       "sha256": "05c14db40088d3db83fa0e57ac1b695695cc40db3929c1d9baa44a845fb2fe9f"
     },
     {
-      "path": "tools\\source-template-port.mjs",
+      "path": "tools/source-template-port.mjs",
       "sha256": "4d6bb4f75e3523707e1ee2e32df1808d60dc27fd9a2fcd3109f5460394644a3f"
     },
     {
-      "path": "tools\\source-topbar-port.mjs",
+      "path": "tools/source-topbar-port.mjs",
       "sha256": "e2b63d7a7843f3746fb892eb0be7a3411f4be928fe2e62a97cfe99bd5598fba8"
     },
     {
-      "path": "tools\\source-ui-exclusions.mjs",
+      "path": "tools/source-ui-exclusions.mjs",
       "sha256": "2e8f62e9f0a57f436dae576688f7b1f4b0947be0f992599622564dedc155d5ac"
     },
     {
-      "path": "tools\\verify-payload.mjs",
+      "path": "tools/verify-payload.mjs",
       "sha256": "9a60f25af49a43bc4d8adddc670a95cdccc2c87054747cd5caafb965b3294041"
     },
     {
-      "path": "vendor\\nanami-telemetry-d1bb533\\LICENSE",
+      "path": "vendor/nanami-telemetry-d1bb533/LICENSE",
       "sha256": "935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43"
     },
     {
-      "path": "vendor\\nanami-telemetry-d1bb533\\apps\\web\\src\\index.css",
+      "path": "vendor/nanami-telemetry-d1bb533/apps/web/src/index.css",
       "sha256": "bfd2bd405cfb4b045647cc3f2fce55ac63911585d57477fe48890f21e7a7ffe3"
     },
     {
-      "path": "vendor\\t3code-quota-ui-v1.4.6\\scripts\\patch-asar.mjs",
+      "path": "vendor/t3code-quota-ui-v1.4.6/scripts/patch-asar.mjs",
       "sha256": "e06979e8efdf69d72ebb106edf5d087ec4cd6407fbf43fdf46e18635b00158c5"
     },
     {
-      "path": "vendor\\t3code-quota-ui-v1.4.6\\scripts\\stardust\\v9-stardust.css",
+      "path": "vendor/t3code-quota-ui-v1.4.6/scripts/stardust/v9-stardust.css",
       "sha256": "858f45e1cd786e8049f157bf2f936e144a61f23249586c4055ae54266781a537"
     }
   ]
