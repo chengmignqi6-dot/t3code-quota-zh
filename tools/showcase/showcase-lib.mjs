@@ -30,7 +30,7 @@ export const antigravity=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${
 export const openai=(x,y,s=1,color=C.ink)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="${color}" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3.3l7.4 4.3v8.8L12 20.7 4.6 16.4V7.6z"/><path d="M12 7.4l4 2.3v4.6l-4 2.3-4-2.3V9.7z"/></g>`;
 export const star=(x,y,s=1,fill=C.ink)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5-4.8-4.6 6.6-.9z" fill="${fill}"/></g>`;
 export const check=(x,y,s=1,color=C.text)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></g>`;
-// Window chips used at the right end of the footer: e.g. 5小时 93% / 周额度 40%.
+// Quota window chips used at the right end of the footer: e.g. 周额度 61%.
 export function quotaChip(x,y,label,pct,ringPct){
  return [
   ringGauge(x,y-4,5.4,ringPct,{stroke:1.9,color:'#9a9aa2'}),
@@ -44,14 +44,13 @@ export function footerNative(x,y){
  const S=[];
  S.push(t(x,y,'上下文',{size:11,fill:C.muted}));
  S.push(bar(x+48,y-8,52,8,{segments:[{w:24.5,fill:C.blue},{w:0.5,fill:C.orange}]}));
- S.push(t(x+108,y,'498k/1m',{size:11.5,weight:600}));
- S.push(t(x+168,y,'48%',{size:11,fill:C.muted}));
- S.push(dot(x+202,y-4,C.faint));
- S.push(t(x+212,y,'12轮 · 工具118次 · 192词元/秒',{size:11,fill:C.muted}));
- S.push(line(x+410,y-11,x+410,y+5,{stroke:C.border}));
- S.push(t(x+424,y,'498.4K词元 · 命中95%',{size:11,fill:C.muted}));
- S.push(quotaChip(x+542,y,'5小时','93%',93));
- S.push(quotaChip(x+624,y,'周额度','40%',40));
+ S.push(t(x+108,y,'218k/258k',{size:11.5,weight:600}));
+ S.push(t(x+174,y,'84%',{size:11,fill:C.muted}));
+ S.push(dot(x+206,y-4,C.faint));
+ S.push(t(x+216,y,'12轮 · 工具574次 · 958词元/秒',{size:11,fill:C.muted}));
+ S.push(line(x+414,y-11,x+414,y+5,{stroke:C.border}));
+ S.push(t(x+428,y,'217.7K词元 · 命中99%',{size:11,fill:C.muted}));
+ S.push(quotaChip(x+640,y,'周额度','61%',61));
  return S.join('');
 }
 export const dot=(x,y,color)=>`<circle cx="${x}" cy="${y}" r="2.1" fill="${color}"/>`;

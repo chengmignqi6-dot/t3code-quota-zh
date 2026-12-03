@@ -1,7 +1,6 @@
-import fs from 'node:fs';import path from 'node:path';
-const dir=process.argv[2]??'docs/showcase';
-const pngDir=process.argv[3]??'.showcase-renders';
-fs.mkdirSync(pngDir,{recursive:true});
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
+const repo=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');const dir=path.resolve(repo,process.argv[2]??'docs/showcase');
+const pngDir=path.resolve(repo,process.argv[3]??'.showcase-renders');
 const files=fs.readdirSync(dir).filter(f=>f.endsWith('.svg')).sort();
 const task=await taskSpace('render t3code-quota-zh showcase');
 const page=task.page('p1');

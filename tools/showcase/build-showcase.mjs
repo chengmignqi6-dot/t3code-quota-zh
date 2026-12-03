@@ -7,24 +7,21 @@ fs.mkdirSync(OUT,{recursive:true});
 const DEFS=`<defs>${shadowFilter}${heroFilter}</defs>`;
 const group=(x,y,k,body)=>`<g transform="translate(${x} ${y}) scale(${k})">${body}</g>`;
 const D={
- ctx:{pct:48,used:'498k',max:'1m',cached:'494k',cachedPct:'47%',uncached:'4.2k',uncachedPct:'0.4%',free:'550k',freePct:'52%',lastHit:'99%',sessionHit:'95%',turns:'12轮',tools:'工具118次'},
- foot:{tokens:'498.4K词元',hit:'95%'},
- quota:{five:93,week:40},
+ ctx:{pct:84,used:'218k',max:'258k',cached:'217k',cachedPct:'84%',uncached:'853',uncachedPct:'0.3%',free:'41k',freePct:'16%',lastHit:'100%',sessionHit:'99%',turns:'12轮',tools:'工具574次'},
+ foot:{tokens:'217.7K词元',hit:'99%'},
+ quota:{week:61},
  model:'Gemini 4 Neon',
  limits:[
-  {title:'Gemini · 5-hour',pct:93,reset:'4小时56分钟',note:'⚡ Fast · ~51m to cap'},
-  {title:'Gemini · Weekly',pct:40,reset:'4天23小时',note:'⚡ Fast · ~1d 8h to cap',striped:true},
-  {title:'Claude & GPT (shared) · 5-hour',pct:100,note:'✨ Full capacity'},
-  {title:'Claude & GPT (shared) · Weekly',pct:100,note:'✨ Full capacity'}
+  {title:'Weekly',pct:61,reset:'6天2小时',note:'⚡ Fast · ~1d 9h to cap',striped:true,legend:'Codex 61%',barFill:'#c7c7cd'}
  ],
- cost:{total:'¥318.20',sessions:'9 个会话',chart:'每小时费用',y:['¥240.00','¥160.00','¥80.00','0'],
-  totals:[['处理的 token','96M'],['缓存的输入','88M'],['未缓存的输入','6.4M'],['输出','620K'],['缓存节省','¥1,845.70']],
-  parts:[['输入框','¥112.40',0.35],['缓存读取','¥142.30',0.45],['输出','¥63.50',0.20]],
-  rows:[['gemini-4-neon','¥318.20','98.7%','94M'],['antigravity-model-0','未定价','1.3%','1.2M']]},
- token:{total:'96M',sessions:'9 个会话',chart:'每小时处理的 token',y:['24M','16M','8M','0'],
-  totals:[['处理的 token','96M'],['缓存的输入','88M'],['未缓存的输入','6.4M'],['输出','620K'],['缓存节省','¥1,845.70']],
-  parts:[['输入框','6.4M',0.15],['缓存读取','88M',0.72],['输出','620K',0.13]],
-  rows:[['gemini-4-neon','¥318.20','98.7%','94M'],['antigravity-model-0','未定价','1.3%','1.2M']]}
+ cost:{total:'¥1,993.26',sessions:'17 个会话',chart:'每小时费用',y:['¥300.00','¥200.00','¥100.00','0'],
+  totals:[['处理的 token','919M'],['缓存的输入','902M'],['未缓存的输入','15.4M'],['输出','2.02M'],['缓存节省','¥26,066.30']],
+  parts:[['输入框','¥384.71',0.19],['缓存读取','¥1,371.91',0.69],['输出','¥236.64',0.12]],
+  rows:[['gpt-6.2-sol','¥962.10','48.3%','590M'],['gpt-6.2-astra','¥670.92','33.7%','188M'],['gemini-4-neon','¥359.40','18.0%','140M'],['gpt-6.1-terra','¥0.85','<0.1%','818K']]},
+ token:{total:'910M',sessions:'17 个会话',chart:'每小时处理的 token',y:['150M','100M','50M','0'],
+  totals:[['处理的 token','910M'],['缓存的输入','892M'],['未缓存的输入','15.4M'],['输出','2.01M'],['缓存节省','¥25,721.14']],
+  parts:[['输入框','15.4M',0.02],['缓存读取','892M',0.88],['输出','2.01M',0.10]],
+  rows:[['gpt-6.2-sol','¥952.79','64.2%','584M'],['gpt-6.2-astra','¥660.06','20.3%','185M'],['gemini-4-neon','¥359.40','15.4%','140M'],['gpt-6.1-terra','¥0.85','<0.1%','818K']]}
 };
 
 // ---------------- native panels (native pixel coordinates) ----------------
@@ -33,10 +30,10 @@ function composerNative(){
  S.push(r(0,0,W,H,{fill:'#ffffff',rx:12,stroke:'#ececee'}));
  S.push(t(17,74,'想询问什么都可以。@ 引用文件，$ 使用技能，/ 输入命令',{size:13,fill:C.faint}));
  S.push(paperclip(15,126,1.05));
- S.push(r(485,132,126,28,{fill:C.hover,rx:14}));
- S.push(antigravity(495,137,0.62));
- S.push(t(519,151,'4 Neon High',{size:12.5,weight:500}));
- S.push(chevron(591,141,0.85));
+ S.push(r(470,132,141,28,{fill:C.hover,rx:14}));
+ S.push(openai(480,138,0.6));
+ S.push(t(504,151,'6.2 Astra High',{size:12.5,weight:500}));
+ S.push(chevron(602,141,0.85));
  S.push(`<path d="M632 142a4 4 0 0 1 8 0v6a4 4 0 0 1-8 0z" fill="none" stroke="${C.muted}" stroke-width="1.5"/><path d="M628 148a8 8 0 0 0 16 0M636 158v4" fill="none" stroke="${C.muted}" stroke-width="1.5" stroke-linecap="round"/>`);
  S.push(`<circle cx="697" cy="146" r="16" fill="${C.blue}"/><path d="M697 153v-13M691 146l6-6 6 6" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>`);
  S.push(line(12,169,723,169,{stroke:'#ededef'}));
@@ -109,9 +106,9 @@ function contextPanel(){
  const S=[];const W=270,H=286;
  S.push(r(0,0,W,H,{fill:'#ffffff',rx:12,stroke:'#ececee'}));
  S.push(t(14,30,'上下文',{size:13,fill:'#3f3f46'}));
- S.push(t(14,64,'已用48%',{size:18,weight:600}));
- S.push(t(256,63,'498k / 1m',{size:12.5,fill:C.muted,anchor:'end',mono:true}));
- S.push(bar(14,80,242,8,{segments:[{w:108,fill:C.blue},{w:3,fill:C.orange}]}));
+ S.push(t(14,64,'已用84%',{size:18,weight:600}));
+ S.push(t(256,63,'218k / 258k',{size:12.5,fill:C.muted,anchor:'end',mono:true}));
+ S.push(bar(14,80,242,8,{segments:[{w:203,fill:C.blue},{w:4,fill:C.orange}]}));
  for(const [y,color,label,value,pct] of [[120,'#2b7fff','已缓存',D.ctx.cached,D.ctx.cachedPct],[152,'#fe9a00','未缓存',D.ctx.uncached,D.ctx.uncachedPct]]){
   S.push(r(16,y-9,10,10,{fill:color,rx:2.5}));
   S.push(t(36,y,label,{size:13}));
@@ -125,11 +122,11 @@ function contextPanel(){
  S.push(t(256,197,D.ctx.freePct,{size:12,fill:C.muted,anchor:'end'}));
  S.push(line(14,214,256,214,{stroke:'#ededef'}));
  S.push(t(14,240,'缓存命中',{size:12.5,fill:C.muted}));
- S.push(t(256,240,'会话95%',{size:11,fill:C.faint,anchor:'end'}));
- S.push(t(157,240,'最近99%',{size:12,fill:C.blue,weight:600,anchor:'end'}));
+ S.push(t(256,240,'会话99%',{size:11,fill:C.faint,anchor:'end'}));
+ S.push(t(157,240,'最近100%',{size:12,fill:C.blue,weight:600,anchor:'end'}));
  S.push(t(196,240,'·',{size:11,fill:C.faint}));
  S.push(line(14,254,256,254,{stroke:'#f4f4f5'}));
- S.push(t(14,276,'12轮 · 工具118次',{size:11,fill:C.muted}));
+ S.push(t(14,276,'12轮 · 工具574次',{size:11,fill:C.muted}));
  return {body:S.join(''),w:W,h:H};
 }
 function quotaCardNative(y,label,pct,reset){
@@ -147,21 +144,20 @@ function quotaCardNative(y,label,pct,reset){
 function quotaPanel(){
  const W=315,H=300,S=[];
  S.push(r(0,0,W,H,{fill:'#ffffff',rx:12,stroke:'#ececee'}));
- S.push(t(16,32,'Antigravity · gemini-4-neon',{size:13,weight:600}));
- S.push(t(299,32,'Google账号',{size:12.5,fill:C.muted,anchor:'end'}));
- S.push(quotaCardNative(46,'5小时',D.quota.five,'4小时56分后重置'));
- S.push(quotaCardNative(154,'周额度',D.quota.week,'4天23小时后重置'));
+ S.push(t(16,32,'Codex cli · gpt-6.2-…',{size:13,weight:600}));
+ S.push(t(299,32,'ChatGPT Pro 100',{size:12,fill:C.muted,anchor:'end'}));
+ S.push(quotaCardNative(46,'周额度',D.quota.week,'6天2小时后重置'));
  S.push(line(16,262,299,262,{stroke:'#ededef'}));
  S.push(t(299,288,'全部额度',{size:12.5,weight:500,anchor:'end'}));
  return {body:S.join(''),w:W,h:H};
 }
 const PICKERS={
  antigravity:{heading:'4 Neon',rows:[
-  {name:'Gemini 4 Neon',badge:'40%',fav:true},{name:'Gemini 4 Carbon',badge:'40%'},{name:'Gemini 4 Argon',badge:'40%'},
-  {name:'Gemini 4 Hydrogen',badge:'40%'},{name:'Orchestrator (Neon)',badge:'40%'},{name:'Orchestrator (Carbon)',badge:'40%'},
-  {name:'Orchestrator (Argon)',badge:'40%'},{name:'Gemini 3.8 Flash',badge:'40%'},{name:'Claude Opus 5.5',badge:'40%'}]},
+  {name:'Gemini 4 Neon',fav:true},{name:'Gemini 4 Carbon'},{name:'Gemini 4 Argon'},
+  {name:'Gemini 4 Hydrogen'},{name:'Orchestrator (Neon)'},{name:'Orchestrator (Carbon)'},
+  {name:'Orchestrator (Argon)'},{name:'Gemini 3.8 Flash'},{name:'Claude Opus 5.5'}]},
  codex:{heading:'GPT-6.2-Sol',rows:[
-  {name:'GPT-6.2-Sol'},{name:'GPT-6.2-Astra'},{name:'GPT-6.1 Terra'},{name:'GPT-6.1-Sol'},{name:'GPT-6-Astra'},
+  {name:'GPT-6.2-Sol',badge:'61%'},{name:'GPT-6.2-Astra',badge:'61%'},{name:'GPT-6.1 Terra'},{name:'GPT-6.1-Sol'},{name:'GPT-6-Astra'},
   {name:'GPT-6-Sol'},{name:'GPT-6-Luna'},{name:'GPT-5.6-Sol'},{name:'GPT-5.6-Terra'}]}
 };
 function pickerPanel(provider='antigravity'){
@@ -227,8 +223,8 @@ function usageShell(active){
  });
  S.push(r(1396,42,112,32,{fill:'#f4f4f5',rx:9}));
  S.push(r(1399,45,52,26,{fill:'#ffffff',rx:7}));
- S.push(t(1425,63,'¥ CNY',{size:12.5,anchor:'middle'}));
- S.push(t(1479,63,'$ USD',{size:12.5,fill:C.muted,anchor:'middle'}));
+ S.push(t(1425,63,'¥',{size:12.5,anchor:'middle'}));
+ S.push(t(1479,63,'$',{size:12.5,fill:C.muted,anchor:'middle'}));
  S.push(`<path d="M1528 52a9 9 0 1 1 3 7" fill="none" stroke="${C.muted}" stroke-width="1.5"/><path d="M1526 48l5 1-1 5" fill="none" stroke="${C.muted}" stroke-width="1.5"/>`);
  S.push(`<path d="M1556 52l12 12M1568 52l-12 12" stroke="#5b5b60" stroke-width="1.6" stroke-linecap="round"/>`);
  S.push(line(30,96,1570,96,{stroke:'#ededef'}));
@@ -241,15 +237,15 @@ function quotaCardPage(x,y,w,c){
  S.push(t(x+20,y+64,c.pct+'%',{size:22,weight:600}));
  S.push(t(x+20+(c.pct===100?65:51),y+63,'剩余',{size:12.5,fill:C.muted}));
  if(c.pct<100)S.push(`<path d="M${x+122} ${y+54}l4-4 4 4M${x+122} ${y+58}l6-5 6 5" fill="none" stroke="${C.faint}" stroke-width="1.3"/>`);
- S.push(r(x+20,y+78,w-40,14,{fill:'#d4ceec',rx:7}));
- S.push(r(x+20+40,y+78,Math.max(4,(w-80)*c.pct/100-40),14,{fill:'#d4ceec'}));
- S.push(r(x+20,y+78,(w-40)*c.pct/100,14,{fill:'#d4ceec',rx:7}));
+ S.push(r(x+20,y+78,w-40,14,{fill:c.barFill||'#d4ceec',rx:7}));
+ S.push(r(x+20+40,y+78,Math.max(4,(w-80)*c.pct/100-40),14,{fill:c.barFill||'#d4ceec'}));
+ S.push(r(x+20,y+78,(w-40)*c.pct/100,14,{fill:c.barFill||'#d4ceec',rx:7}));
  if(c.striped)S.push(`<path d="M${x+26+(w-40)*c.pct/100} ${y+91}l16-13M${x+38+(w-40)*c.pct/100} ${y+91}l13-10M${x+52+(w-40)*c.pct/100} ${y+91}l10-8M${x+64+(w-40)*c.pct/100} ${y+91}l7-6" stroke="#ffffff" stroke-width="2.4"/>`);
  S.push(t(x+w/2,y+89,'1',{size:10.5,fill:'#3f3f46',anchor:'middle'}));
  S.push(r(x+w-32,y+72,2,26,{fill:'#3f3f46',rx:1}));
  S.push(r(x+20,y+102,13,13,{fill:'#e6e2f4',rx:3}));
  S.push(t(x+26.5,y+112,'1',{size:9,fill:'#5b4f8a',anchor:'middle'}));
- S.push(t(x+40,y+113,'Antigravity '+c.pct+'%',{size:12.5}));
+ S.push(t(x+40,y+113,c.legend||('Antigravity '+c.pct+'%'),{size:12.5}));
  if(c.reset)S.push(clock(x+w-104,y+102,0.72,C.faint)+t(x+w-20,y+113,c.reset,{size:12,fill:C.muted,anchor:'end'}));
  S.push(t(x+20,y+140,c.note,{size:12.5}));
  return S.join('');
@@ -273,10 +269,16 @@ function usageBody(kind){
  S.push(t(56,222,d.sessions+' · API 估算',{size:12,fill:C.muted}));
  S.push(t(56,272,'ChatGPT 共享用量',{size:12.5,fill:C.muted}));
  S.push(t(736,272,'管理用量 ↗',{size:12,fill:'#3f3f46',anchor:'end'}));
- S.push(dot(64,300,'#8b5cf6')+antigravity(74,288,0.66));
- S.push(t(96,304,'Antigravity  '+d.sessions,{size:12.5}));
- S.push(t(736,304,d.total,{size:12.5,anchor:'end'}));
- S.push(t(96,324,'占'+(kind==='费用'?'费用':'token')+'的 100.0% · '+(kind==='费用'?'96M token':'¥318.20'),{size:11,fill:C.muted}));
+ const providers=kind==='费用'
+  ? [['openai','Codex','11 个会话','82.0%','779M token','¥1,613.87'],['antigravity','Antigravity','6 个会话','18.0%','140M token','¥359.40']]
+  : [['openai','Codex','11 个会话','84.6%','770M token','¥1,613.69'],['antigravity','Antigravity','6 个会话','15.4%','140M token','¥359.40']];
+ providers.forEach(([icon,name,sessions,share,tokens,cost],i)=>{
+  const y=300+i*46;
+  S.push(icon==='openai'?openai(64,y-12,0.66):(dot(64,y,'#8b5cf6')+antigravity(64,y-12,0.66)));
+  S.push(t(86,y,name+'  '+sessions,{size:12.5}));
+  S.push(t(736,y,cost,{size:12.5,anchor:'end'}));
+  S.push(t(86,y+20,'占'+(kind==='费用'?'费用':'token')+'的 '+share+' · '+tokens,{size:11,fill:C.muted}));
+ });
  S.push(t(800,160,d.chart,{size:12.5,fill:'#3f3f46'}));
  S.push(chartBlock(840,180,560,180,d.y));
  for(const [i,[label,value]] of d.totals.entries()){const x=56+i*136;S.push(t(x,400,label,{size:11.5,fill:C.muted}));S.push(t(x,424,value,{size:14,weight:500}));}
@@ -301,18 +303,15 @@ function usageBody(kind){
 }
 function limitsBody(){
  const S=[];const cards=D.limits;
- S.push(antigravity(56,112,0.86));
- S.push(t(84,127,'Antigravity',{size:13.5,weight:600}));
- S.push(quotaCardPage(56,142,660,cards[0]));
- S.push(quotaCardPage(736,142,660,cards[1]));
- S.push(quotaCardPage(56,310,660,cards[2]));
- S.push(quotaCardPage(736,310,660,cards[3]));
- S.push(r(56,478,1340,116,{fill:'#ffffff',rx:12,stroke:'#ececee'}));
- S.push(openai(76,512,0.95));
- S.push(t(116,516,'ChatGPT usage',{size:13.5,weight:500}));
- S.push(t(116,540,'DESKTOP-DEMO 上的 Codex',{size:12.5,fill:C.muted}));
- S.push(t(116,562,'用已连接的账户在 ChatGPT 中查看用量。',{size:12,fill:C.muted}));
- S.push(t(1376,540,'管理用量 ↗',{size:12.5,fill:'#3f3f46',anchor:'end'}));
+ S.push(openai(56,112,0.86));
+ S.push(t(84,127,'Codex',{size:13.5,weight:600}));
+ S.push(quotaCardPage(56,142,1340,cards[0]));
+ S.push(r(56,318,1340,116,{fill:'#ffffff',rx:12,stroke:'#ececee'}));
+ S.push(openai(76,352,0.95));
+ S.push(t(116,356,'ChatGPT usage',{size:13.5,weight:500}));
+ S.push(t(116,380,'DESKTOP-DEMO 上的 Codex',{size:12.5,fill:C.muted}));
+ S.push(t(116,402,'用已连接的账户在 ChatGPT 中查看用量。',{size:12,fill:C.muted}));
+ S.push(t(1376,380,'管理用量 ↗',{size:12.5,fill:'#3f3f46',anchor:'end'}));
  return S.join('');
 }
 // ---------------- legend helpers ----------------
@@ -337,7 +336,7 @@ function heroOverview(){
  S.push(t(72,222,'T3 Code',{size:16,fill:'#93c5fd',weight:600,spacing:2}));
  S.push(t(72,300,'精简额度栏',{size:64,weight:700,fill:'#ffffff'}));
  S.push(t(72,368,'中文上下文 · 费用货币',{size:34,weight:600,fill:'#e4e4e7'}));
- S.push(t(72,418,'T3 Code 0.1.12 固定构建 · 只改 10 个前端文件',{size:16,fill:'#8b8b98'}));
+ S.push(t(72,418,'T3 Code 0.1.13 固定构建 · 只改 10 个前端文件',{size:16,fill:'#8b8b98'}));
  const chips=[['一行底栏','上下文 / 轮次 / 缓存 / 额度'],['原生控件','模型选择器与用量页'],['可逆安装','哈希门禁 + 原版备份']];
  chips.forEach(([title,desc],i)=>{
   const y=470+i*78;
@@ -354,7 +353,7 @@ function heroStrip(){
  const W=1600,H=900,S=[darkCanvas(W,H)];
  const composer=composerNative(),ctx=contextPanel(),quo=quotaPanel();
  S.push(t(72,110,'一行看完',{size:52,weight:700,fill:'#ffffff'}));
- S.push(t(72,156,'上下文 · 轮次 · 工具 · 速度 · 缓存 · 5 小时与周额度',{size:19,fill:'#a1a1aa'}));
+ S.push(t(72,156,'上下文 · 轮次 · 工具 · 速度 · 缓存 · 额度窗口',{size:19,fill:'#a1a1aa'}));
  // composer first (bottom), popovers above it
  S.push(`<g filter="url(#hero)">${r(416,676,768,232,{fill:'#ffffff',rx:14})}</g>`);
  S.push(`<g clip-path="url(#cclip)">${group(416,676,1.04,composer.body)}</g>`);
@@ -391,7 +390,7 @@ function heroUsage(){
  S.push(r(320,772,232,34,{fill:'#ffffff',rx:17,opacity:0.08}));
  S.push(t(436,794,'未定价模型保留原文',{size:12.5,fill:'#d4d4d8',anchor:'middle'}));
  S.push(r(568,772,232,34,{fill:'#ffffff',rx:17,opacity:0.08}));
- S.push(t(684,794,'¥ CNY / $ USD',{size:12.5,fill:'#d4d4d8',anchor:'middle'}));
+ S.push(t(684,794,'¥ / $ 货币切换',{size:12.5,fill:'#d4d4d8',anchor:'middle'}));
  S.push(t(72,860,'演示数据 · 非真实项目 / 账号 / 会话',{size:11.5,fill:'#6b6b78'}));
  S.push(t(1528,860,'基于 T3 Code · Leobai03/t3code-quota-ui · nanami-0713/t3code',{size:11.5,fill:'#6b6b78',anchor:'end'}));
  return svg(W,H,DEFS+S.join(''),{title:'用量页 · 主图',desc:'深色主图：限制页与费用页并排。演示数据。'});
@@ -424,7 +423,7 @@ function overviewMap(){
  mini.push(t(1102,834,'Gemini · Weekly',{size:11,weight:500}));
  mini.push(t(1102,860,'40%',{size:17,weight:600}));
  mini.push(r(1102,872,380,9,{fill:'#d4ceec',rx:4.5}));
- mini.push(t(1102,900,'费用 / token / 限制 · ¥ CNY / $ USD',{size:10,fill:C.muted}));
+ mini.push(t(1102,900,'费用 / token / 限制 · ¥ / $ 货币切换',{size:10,fill:C.muted}));
  S.push(tile(1066,640,478,320,'5','点“全部额度” → 用量页','限制 / 费用 / token 共用同一份数据',mini.join('')));
  S.push(r(56,470,470,490,{fill:'#f9f9fb',rx:16,stroke:'#ececee'}));
  S.push(t(84,514,'阅读顺序',{size:13.5,weight:600}));
@@ -446,7 +445,7 @@ function detailComposer(){
   ['1','上下文入口','点开上下文面板：已用 / 已缓存 / 未缓存 / 剩余空间 / 缓存命中。',60,470],
   ['2','轮次 · 工具 · 速度','本轮轮数、工具调用次数与输出速度（词元/秒）。',60,556],
   ['3','词元与缓存','会话累计词元与缓存命中率，与轮次统计用竖线分隔。',760,470],
-  ['4','5 小时 / 周额度','两个窗口各一个入口；点开额度面板可看分段条与重置时间。',760,556]
+  ['4','额度窗口','上游返回的每个窗口一个入口；点开可看分段条与重置时间。',760,556]
  ];
  for(const [n,title,desc,x,y] of items){S.push(callout(n,x+11,y-4));S.push(t(x+30,y,title,{size:13,weight:600}));S.push(t(x+30,y+19,desc,{size:11.5,fill:C.muted}));}
  S.push(t(40,H-16,'示意数据；实际数值随会话变化，缺失时不补造。',{size:10.5,fill:C.faint}));
@@ -474,30 +473,29 @@ function detailQuota(){
  S.push(legendRows([
   ['1','提供方 · 模型','实例与模型始终成对；换模型立刻换额度来源。',88],
   ['2','账号归属','额度所属账号，不与其他提供商混排。',126],
-  ['3','5 小时窗口','原生 5 小时窗口与重置倒计时。',210],
+  ['3','周额度窗口','当前账号上报的额度窗口与重置倒计时。',210],
   ['4','分段条与刻度','每格 5%，右侧刻度标记当前剩余。',300],
-  ['5','周额度窗口','同一账号的周额度与重置倒计时。',360],
-  ['6','全部额度','进入用量页“限制”，查看全部提供商与共享池。',520]
+  ['5','全部额度','进入用量页“限制”，查看全部提供商与共享池。',520]
  ],636,right));
- return svg(W,H,DEFS+S.join(''),{title:'额度面板（5 小时 + 周额度）',desc:'额度面板的六个区域说明。'});
+ return svg(W,H,DEFS+S.join(''),{title:'额度面板',desc:'额度面板的五个区域说明。'});
 }
 function detailPicker(){
  const a=pickerPanel('antigravity'),c=pickerPanel('codex');const W=1600,H=620,S=[];
  S.push(r(0,0,W,H,{fill:'#ffffff'}));
  S.push(t(40,64,'同一个选择器，两个提供方',{size:20,weight:700}));
  S.push(t(40,92,'提供商之间不会混排：切到哪个提供方，就只显示该提供方的模型。',{size:12.5,fill:C.muted}));
- S.push(t(40,128,'Antigravity · 每行显示所属池剩余额度',{size:12,weight:600,fill:'#3f3f46'}));
+ S.push(t(40,128,'Antigravity · 当前未上报额度，不显示百分比',{size:12,weight:600,fill:'#3f3f46'}));
  S.push(`<g filter="url(#sh)">${group(40,142,1,a.body)}</g>`);
- S.push(t(560,128,'Codex · 上游未返回额度，不做标记',{size:12,weight:600,fill:'#3f3f46'}));
+ S.push(t(560,128,'Codex · 每行显示所属池剩余额度',{size:12,weight:600,fill:'#3f3f46'}));
  S.push(`<g filter="url(#sh)">${group(560,142,1,c.body)}</g>`);
  S.push(legendRows([
   ['1','收藏与搜索','顶部固定收藏位；搜索框按名称过滤。',156],
   ['2','提供商栏','收藏 / Codex / Antigravity，选中项有蓝色指示条。',214],
-  ['3','每模型额度','Antigravity 行显示所属池剩余；偏低时转为琥珀色。',272],
-  ['4','不一致不补造','Codex 没有额度数据时不显示任何百分比。',330],
+  ['3','每模型额度','有额度数据的提供商在每行显示所属池剩余；偏低时转为琥珀色。',272],
+  ['4','不一致不补造','没有额度数据时不显示任何百分比，也不跨提供商套用。',330],
   ['5','快捷键与强度','Ctrl+1…9 直接切换，右侧保留原生 Thinking Level。',388]
  ],1080,null));
- return svg(W,H,DEFS+S.join(''),{title:'模型选择器（两个提供方对照）',desc:'Antigravity 有每模型额度，Codex 没有；两边不混排。'});
+ return svg(W,H,DEFS+S.join(''),{title:'模型选择器（两个提供方对照）',desc:'Codex 有每模型额度，Antigravity 当前未上报；两边不混排。'});
 }
 function detailLimits(){
  const {head,W,H}=usageShell('限制');const S=[head,limitsBody()];
@@ -544,7 +542,7 @@ function detailFlow(){
  mini.push(t(1140,782,'Claude & GPT (shared) · 5-hour',{size:10.5,weight:500}));
  mini.push(t(1140,812,'100%',{size:18,weight:600}));
  mini.push(r(1140,826,368,10,{fill:'#d4ceec',rx:5}));
- mini.push(t(1140,862,'费用 / token / 限制 · ¥ CNY / $ USD',{size:9,fill:C.muted}));
+ mini.push(t(1140,862,'费用 / token / 限制 · ¥ / $ 货币切换',{size:9,fill:C.muted}));
  S.push(tile(1104,510,440,430,'5','点“全部额度” → 用量页',mini.join('')));
  const arrow=(x1,y1,x2,y2,label,lx,ly)=>{const S2=[`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="#b9b9c2" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>`,`<path d="M${x2} ${y2}l-7-3 1 7z" fill="#b9b9c2"/>`];if(label)S2.push(t(lx,ly,label,{size:11,fill:C.muted,anchor:'middle'}));return S2.join('');};
  S.push(arrow(478,250,554,250,'点“上下文”',516,232));
@@ -573,8 +571,7 @@ function stripRow({x,y,w,tokens=true,cluster=true,labels=true}){
   S.push(t(mid+14,y+19,'20轮 · 工具399次 · 141词元/秒',{size:11,fill:C.muted}));
   if(tokens){S.push(line(mid+206,y+8,mid+206,y+22,{stroke:C.border}));S.push(t(mid+218,y+19,'199.0K词元 · 命中96%',{size:11,fill:C.muted}));}
  }
- S.push(quotaChip(quotaX,y+19,labels?'5小时':'','50%',50));
- S.push(quotaChip(quotaX+(labels?74:44),y+19,labels?'周额度':'','30%',30));
+ S.push(quotaChip(quotaX,y+19,labels?'周额度':'','61%',61));
  return S.join('');
 }
 function detailResponsive(){
@@ -582,7 +579,7 @@ function detailResponsive(){
   {w:720,win:'≥ 1200px',note:'全部信息：上下文 / 轮次·工具·速度 / 词元·命中 / 额度',opts:{}},
   {w:620,win:'≈ 900px',note:'隐藏「词元 · 命中」，保留轮次、工具与速度',opts:{tokens:false}},
   {w:520,win:'≈ 700px',note:'隐藏整组统计；被藏的轮次/工具在上下文面板里仍有',opts:{tokens:false,cluster:false}},
-  {w:370,win:'< 600px',note:'隐藏文字标签，只留数值与额度圆环（安全网）',opts:{tokens:false,cluster:false,labels:false}}
+  {w:370,win:'< 600px',note:'隐藏文字标签，只留数值与额度（安全网）',opts:{tokens:false,cluster:false,labels:false}}
  ];
  S.push(r(0,0,W,H,{fill:'#ffffff'}));
  S.push(t(56,64,'窄窗口：一行永远不叠字',{size:25,weight:700}));
@@ -614,7 +611,7 @@ const scenes=new Map([
  ['detail-responsive',detailResponsive()],
  ['detail-limits',detailLimits()],
  ['detail-cost',detailUsage('费用','detail-cost','用量页 · 费用',[
-   ['1','费用与货币','¥ CNY / $ USD 只改显示，不改统计。',520],
+   ['1','费用与货币','¥ / $ 货币切换 只改显示，不改统计。',520],
    ['2','图表刻度','纵轴随货币格式化，横轴保留原生时间。',584],
    ['3','统计口径','处理的 token、缓存输入、未缓存输入、输出与节省。',648],
    ['4','类型占比','输入 / 缓存读取 / 输出三段比例。',712],

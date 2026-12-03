@@ -1,0 +1,72 @@
+[
+  {
+    "path": "index.html",
+    "size": 23506,
+    "sha256": "9d58f47429e15600c6acc68ae6b23758995ca72f74293f4b3a2f8c2e433557a2"
+  },
+  {
+    "path": "assets/ThreadRouteView-CBonv_3i.js",
+    "size": 1021421,
+    "sha256": "5464ddf4e47841a1799079fdc05145474013f8c268224390b2dccf3f76521c9f"
+  },
+  {
+    "path": "assets/ProviderModelPicker-l8c5zbMp.js",
+    "size": 57479,
+    "sha256": "c4632fecedcf8edb07f303a9cb4e7fa03aac302361849df81b23c9318896edf4"
+  },
+  {
+    "path": "assets/_chat.usage-BSWBO1eQ.js",
+    "size": 92212,
+    "sha256": "016a49ad06b5b886aae6cf6105f306d060ed2be7fe369a11789a6a56a6543c1c"
+  },
+  {
+    "path": "assets/UsageLimits-Dc1W_G1R.js",
+    "size": 40564,
+    "sha256": "467d24502aabe8c42e5d0230282c69af984c87204f27e345e0d88ade4880b76b"
+  },
+  {
+    "path": "assets/usageFormat-cavPL54A.js",
+    "size": 11986,
+    "sha256": "5621de46af89cb46b817c149232ab41c706bde4ed9f639ce61e4e03ff9780da1"
+  },
+  {
+    "path": "assets/runtime-BWxaqwn7.js",
+    "size": 299717,
+    "sha256": "3c8f12bcaf097cad9f88275bb7348b1d00b07729ea1e0f9b4acfedc49c735bec"
+  },
+  {
+    "path": "assets/network-DUK9MIbu.js",
+    "size": 607173,
+    "sha256": "76d5d0596fcb4e3206f078b74d1fe5c198b498dcded4855f378bbffd530e2b58"
+  },
+  {
+    "path": "assets/entities-Cv_YurUT.js",
+    "size": 30473,
+    "sha256": "0e4f0eb5adb5ede83ce0bf790171769fc0627695ba409ea1212461bcd34a8dc0"
+  },
+  {
+    "path": "assets/utils-BRWZdN09.js",
+    "size": 930891,
+    "sha256": "71312f2f21f4d654034f92544212ec0555d97b46171e8b1971c09c9084e1a527"
+  },
+  {
+    "path": "assets/react-BP46yLMB.js",
+    "size": 7919,
+    "sha256": "d2f2d7895c28ad28ffdbcfc848c7f3a9f6d34ed9c48e57f62947e6c154cfd56c"
+  },
+  {
+    "path": "assets/with-selector-ehz1dnGQ.js",
+    "size": 6055,
+    "sha256": "4a390285a8a5c85b2bc170b4e37febac68b2dd3db66b304c3abafd1a565a90f3"
+  },
+  {
+    "path": "assets/useNavigate-C3WU9Yd7.js",
+    "size": 967,
+    "sha256": "010b64626f11eb27b35465285370737a2c8a44cdc8b5197a8cd39c9838c8b66b"
+  },
+  {
+    "path": "assets/main-Bls2-oNF.css",
+    "size": 556598,
+    "sha256": "6864290a5a155dd049bd5765081077a88d253cf5422bab2273ad589bb14f9743"
+  }
+]

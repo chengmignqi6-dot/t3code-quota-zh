@@ -1,55 +1,55 @@
 {
   "formatVersion": 1,
-  "t3Version": "0.1.12",
-  "nativeCommit": "ca81b7b97a1c",
-  "originalServerSha256": "0714162c59487f54ffac6009dd283d5d5f12183d90486795ca13e07c23f1ca71",
-  "desktopSha256": "fbf20eaa6e050e15f36a092bfe1b55994275256f03647618e3c148e052b3c498",
-  "patchedServerSha256": "27bbe0a17ba4c22c4d5b858db559eea3127b28850ec0f8316a29103e076df81c",
+  "t3Version": "0.1.13",
+  "nativeCommit": "bc0f04da94f6",
+  "originalServerSha256": "1a6f9c5a4e467f0870a15c3991d3ca587c900befd646f75a9f1bcfab308c0543",
+  "desktopSha256": "8fd57f731b472f7f30c37d69932f3feff869ab3c9f3e4f4351a02b8770bf9edc",
+  "patchedServerSha256": "ec60a2982834e433fd1b382ad4c96f21b5622b38bb9cc001a9e0a663b7943a8d",
   "files": [
     {
       "path": "apps/server/dist/client/index.html",
       "file": "index.html",
-      "sha256": "5a902353777d5ff4571309d50c2ec3c3ab7ae1dede2763e9812e4c7b7830dc97"
+      "sha256": "7fa9cb18b79c68b0d9fc87097bbdee352ade6b3e3db5f9b12ad18772aac3d9c8"
     },
     {
       "path": "apps/server/dist/client/assets/t3-original-telemetry.js",
       "file": "assets/t3-original-telemetry.js",
-      "sha256": "36b98024dddd27a324fcffeca3b20ee0bc0014d13cee45c50ed0c7cb328ab0cb"
+      "sha256": "583e2257f73b9d5a0ee0c2915da90c84ea84e8dc9e4b09747dbfbe628c3c19c7"
     },
     {
       "path": "apps/server/dist/client/assets/t3-original-runtime.js",
       "file": "assets/t3-original-runtime.js",
-      "sha256": "fec85115e33730a4be416a34e7d0052fb3a28dd7e910d47714975019411acdb3"
+      "sha256": "ca8b90a8c4f2ecf8adb405c25fd43b28d5590943baf7e61ebc913e457f7eec89"
     },
     {
-      "path": "apps/server/dist/client/assets/ThreadRouteView-jIIdWstE.js",
-      "file": "assets/ThreadRouteView-jIIdWstE.js",
-      "sha256": "845ff1177d15cf6a8c11dcbb91c0cf053e670139333d2075b2acc67b2158367a"
+      "path": "apps/server/dist/client/assets/ThreadRouteView-CBonv_3i.js",
+      "file": "assets/ThreadRouteView-CBonv_3i.js",
+      "sha256": "b26db1c11c706994bdfea23be9985ad6a1ecb4bb58a829dc0936accacc1d037f"
     },
     {
-      "path": "apps/server/dist/client/assets/_chat.usage-B0MA-7bB.js",
-      "file": "assets/_chat.usage-B0MA-7bB.js",
-      "sha256": "a09e61d23d13c33f8fc83f476ae68b29d895391f82c6660d5c580d398187e305"
+      "path": "apps/server/dist/client/assets/ProviderModelPicker-l8c5zbMp.js",
+      "file": "assets/ProviderModelPicker-l8c5zbMp.js",
+      "sha256": "f77bb90da88d02c8e51599484067aca1a1c9e2448eb3d7630d96fc849364af12"
     },
     {
-      "path": "apps/server/dist/client/assets/ProviderModelPicker-Tx_dd0AL.js",
-      "file": "assets/ProviderModelPicker-Tx_dd0AL.js",
-      "sha256": "7bf6578d6c0050db67a7b3f24b49f92a2a232fa610a1c21e8227bf71a1433ec2"
+      "path": "apps/server/dist/client/assets/_chat.usage-BSWBO1eQ.js",
+      "file": "assets/_chat.usage-BSWBO1eQ.js",
+      "sha256": "5e8c2356b43d514529be67c0c7eaa087ad7781d5f369c791a53e35de8dffd081"
     },
     {
-      "path": "apps/server/dist/client/assets/runtime-CerGdK8c.js",
-      "file": "assets/runtime-CerGdK8c.js",
-      "sha256": "5801ac46380b36726fd6d6d0327708731f96b263f506a322ebd2a91677f986d5"
+      "path": "apps/server/dist/client/assets/runtime-BWxaqwn7.js",
+      "file": "assets/runtime-BWxaqwn7.js",
+      "sha256": "77f55f9b390d7cc936b1a93d657e61cd59225f47ec102409947b318a176c5df3"
     },
     {
-      "path": "apps/server/dist/client/assets/UsageLimits-DJoUW9my.js",
-      "file": "assets/UsageLimits-DJoUW9my.js",
-      "sha256": "5778d67d73a6366b4a7ca57c5b8a41889182cf322109560ce7f03a32837e4204"
+      "path": "apps/server/dist/client/assets/UsageLimits-Dc1W_G1R.js",
+      "file": "assets/UsageLimits-Dc1W_G1R.js",
+      "sha256": "c440755292e71880063f78abe265a3cc9c37086e7919ab1461bcf81e8c6b2229"
     },
     {
-      "path": "apps/server/dist/client/assets/usageFormat-D1we3jzL.js",
-      "file": "assets/usageFormat-D1we3jzL.js",
-      "sha256": "ab3f1f6c2d39c3de01019d222c9a40da9f31372fcfd6c4f76eab6b41ce559fbf"
+      "path": "apps/server/dist/client/assets/usageFormat-cavPL54A.js",
+      "file": "assets/usageFormat-cavPL54A.js",
+      "sha256": "b996e0bca341407c071e912d0990919465b8de82d29d8902ea859bb654bb9f95"
     },
     {
       "path": "apps/server/dist/client/assets/t3-original-source.css",

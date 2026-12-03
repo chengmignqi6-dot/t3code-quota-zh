@@ -32,7 +32,7 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// work/source-port/native-modules-0.1.12/react.js
+// work/source-port/native-modules-0.1.13/react.js
 var react_exports = {};
 __export(react_exports, {
   Activity: () => Activity,
@@ -84,7 +84,7 @@ __export(react_exports, {
 import { t as factory } from "./react-BP46yLMB.js";
 var React, react_default, Activity, Children, Component, Fragment, Profiler, PureComponent, StrictMode, Suspense, ViewTransition, __CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, __COMPILER_RUNTIME, addTransitionType, cache, cacheSignal, cloneElement, createContext, createElement, createRef, forwardRef, isValidElement, lazy, memo, startTransition, unstable_useCacheRefresh, use, useActionState, useCallback, useContext, useDebugValue, useDeferredValue, useEffect, useEffectEvent, useId, useImperativeHandle, useInsertionEffect, useLayoutEffect, useMemo, useOptimistic, useReducer, useRef, useState, useSyncExternalStore, useTransition, version;
 var init_react = __esm({
-  "work/source-port/native-modules-0.1.12/react.js"() {
+  "work/source-port/native-modules-0.1.13/react.js"() {
     React = factory();
     react_default = React;
     ({ Activity, Children, Component, Fragment, Profiler, PureComponent, StrictMode, Suspense, ViewTransition, __CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, __COMPILER_RUNTIME, addTransitionType, cache, cacheSignal, cloneElement, createContext, createElement, createRef, forwardRef, isValidElement, lazy, memo, startTransition, unstable_useCacheRefresh, use, useActionState, useCallback, useContext, useDebugValue, useDeferredValue, useEffect, useEffectEvent, useId, useImperativeHandle, useInsertionEffect, useLayoutEffect, useMemo, useOptimistic, useReducer, useRef, useState, useSyncExternalStore, useTransition, version } = React);
@@ -237,18 +237,18 @@ var require_with_selector = __commonJS({
   }
 });
 
-// src/original-composer-012-entry.jsx
+// src/original-composer-013-entry.jsx
 init_react();
 import { n as useNativeNavigate } from "./useNavigate-C3WU9Yd7.js";
 
-// work/source-port/native-modules-0.1.12/context-locale.js
+// work/source-port/native-modules-0.1.13/context-locale.js
 var LABELS = new Map(Object.entries({ "Cached context": "\u5DF2\u7F13\u5B58", "Uncached context": "\u672A\u7F13\u5B58", "Context": "\u4E0A\u4E0B\u6587", "Used context": "\u5DF2\u7528\u4E0A\u4E0B\u6587", "System prompt": "\u7CFB\u7EDF\u63D0\u793A", "System": "\u7CFB\u7EDF", "Messages": "\u6D88\u606F", "Tools": "\u5DE5\u5177", "Tool definitions": "\u5DE5\u5177\u5B9A\u4E49", "Skills": "\u6280\u80FD", "MCP tools": "MCP\u5DE5\u5177", "Memory files": "\u8BB0\u5FC6\u6587\u4EF6", "Custom agents": "\u81EA\u5B9A\u4E49\u4EE3\u7406", "Context compacts automatically when needed.": "\u4E0A\u4E0B\u6587\u6309\u9700\u81EA\u52A8\u538B\u7F29\u3002" }));
 function contextTextZh(value) {
   if (typeof value !== "string") return value;
   return LABELS.get(value) ?? value.replace(/^Compacts automatically at about ([0-9,]+) tokens\.$/, "\u7EA6$1\u8BCD\u5143\u65F6\u81EA\u52A8\u538B\u7F29\u3002");
 }
 
-// work/source-port/native-modules-0.1.12/quota-locale.js
+// work/source-port/native-modules-0.1.13/quota-locale.js
 var TEXT = new Map(Object.entries({ "Google account": "Google\u8D26\u53F7", "Other model pools": "\u5176\u4ED6\u989D\u5EA6", "Full limits panel": "\u5168\u90E8\u989D\u5EA6", "Refresh quota": "\u5237\u65B0", "Refreshing quota": "\u5237\u65B0\u4E2D", "routed": "\u8DEF\u7531", "Quota unavailable": "\u989D\u5EA6\u6682\u4E0D\u53EF\u7528", "Temporarily unavailable": "\u6682\u4E0D\u53EF\u7528", "Unavailable": "\u6682\u4E0D\u53EF\u7528", "Session": "\u672C\u6B21\u989D\u5EA6", "session": "\u672C\u6B21\u989D\u5EA6" }));
 function quotaTextZh(text) {
   return TEXT.get(text) ?? text;
@@ -275,25 +275,34 @@ function quotaResetZh(formatted) {
   return formatted.replace(/(\d+)d/g, "$1\u5929").replace(/(\d+)h/g, "$1\u5C0F\u65F6").replace(/(\d+)m/g, "$1\u5206").replace(/\s+/g, "") + "\u540E\u91CD\u7F6E";
 }
 
-// work/source-port/native-modules-0.1.12/jsx-runtime.js
+// work/source-port/native-modules-0.1.13/jsx-runtime.js
 import { i as factory2 } from "./with-selector-ehz1dnGQ.js";
 var { jsx, jsxs, Fragment: Fragment2 } = factory2();
 
-// work/source-port/native-modules-0.1.12/provider-availability.js
+// work/source-port/native-modules-0.1.13/provider-availability.js
 var isProviderAvailable = (snapshot) => snapshot.availability !== "unavailable";
 
-// work/source-port/native-modules-0.1.12/date-time.js
-import { Xf as nativeFormatIso } from "./network-IO1fFe6J.js";
-var formatIso = nativeFormatIso;
+// work/source-port/native-modules-0.1.13/date-time.js
+function formatIso(value) {
+  if (value && typeof value === "object" && "epochMilliseconds" in value) {
+    if (!Number.isFinite(value.epochMilliseconds)) throw Error("Invalid time value");
+    return new Date(value.epochMilliseconds).toISOString();
+  }
+  if (typeof value === "string") {
+    if (Number.isNaN(Date.parse(value))) throw Error("Invalid time value");
+    return value;
+  }
+  throw Error("Invalid time value");
+}
 function toEpochMillis(value) {
-  return Date.parse(nativeFormatIso(value));
+  return Date.parse(formatIso(value));
 }
 function makeUnsafe(epochMilliseconds) {
   if (typeof epochMilliseconds !== "number" || !Number.isFinite(epochMilliseconds)) throw Error("Invalid epoch milliseconds");
   return { epochMilliseconds };
 }
 
-// work/source-port/native-modules-0.1.12/shared.js
+// work/source-port/native-modules-0.1.13/shared.js
 var MINUTE = 6e4;
 var HOUR = 60 * MINUTE;
 var DAY = 24 * HOUR;
@@ -580,7 +589,7 @@ var __iconNode = [
 ];
 var RotateCw = createLucideIcon("rotate-cw", __iconNode);
 
-// work/source-port/native-modules-0.1.12/clock.js
+// work/source-port/native-modules-0.1.13/clock.js
 function makeTickStore(read, periodMs) {
   let value = read();
   let timer;
@@ -622,13 +631,13 @@ function makeTickStore(read, periodMs) {
 }
 var minuteTick = makeTickStore(() => (/* @__PURE__ */ new Date()).toISOString().slice(0, 16), 6e4);
 
-// work/source-port/native-modules-0.1.12/now-minute.js
+// work/source-port/native-modules-0.1.13/now-minute.js
 init_react();
 function useNowMinute() {
   return useSyncExternalStore(minuteTick.subscribe, minuteTick.getSnapshot, minuteTick.getSnapshot);
 }
 
-// work/source-port/native-modules-0.1.12/context-format.js
+// work/source-port/native-modules-0.1.13/context-format.js
 function formatContextWindowTokens(value) {
   if (value === null || !Number.isFinite(value)) {
     return "0";
@@ -3758,12 +3767,12 @@ var mergeArrayProperties = (baseObject, mergeObject, key) => {
 };
 var extendTailwindMerge = (configExtension, ...createConfig) => typeof configExtension === "function" ? createTailwindMerge(getDefaultConfig, configExtension, ...createConfig) : createTailwindMerge(() => mergeConfigs(getDefaultConfig(), configExtension), ...createConfig);
 
-// work/source-port/native-modules-0.1.12/keybinding-matching.js
+// work/source-port/native-modules-0.1.13/keybinding-matching.js
 function isMacPlatform(platform3) {
   return /mac|iphone|ipad|ipod/i.test(platform3);
 }
 
-// work/source-port/native-modules-0.1.12/cn.js
+// work/source-port/native-modules-0.1.13/cn.js
 var twMerge = extendTailwindMerge({
   extend: {
     theme: { text: ["2xs", "3xs", "4xs", "5xs"] },
@@ -4207,7 +4216,7 @@ function useRender(params) {
   return useRenderElement(params.defaultTagName ?? "div", params, params);
 }
 
-// work/source-port/native-modules-0.1.12/button.js
+// work/source-port/native-modules-0.1.13/button.js
 var buttonVariants = cva("[--control-icon-color:currentColor] [&_svg]:-mx-0.5 relative inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-[var(--control-radius)] border font-medium text-base outline-none transition-[box-shadow,scale] [&:not([aria-haspopup]):not(:disabled):not([aria-disabled=true])]:will-change-[scale] [&:active:not([aria-haspopup])]:scale-[0.97] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--control-radius)-1px)] pointer-coarse:after:absolute pointer-coarse:after:size-full pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-64 aria-disabled:cursor-not-allowed aria-disabled:opacity-64 sm:text-sm [&_svg:not([class*='text-'])]:text-[var(--control-icon-color)] [&_svg:not([class*='size-'])]:size-4.5 sm:[&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0", {
   defaultVariants: {
     size: "default",
@@ -5903,7 +5912,7 @@ function markOthers(avoidElements, options = {}) {
 // work/source-build-deps/node_modules/@base-ui/react/floating-ui-react/components/FloatingPortal.mjs
 init_react();
 
-// work/source-port/native-modules-0.1.12/react-dom.js
+// work/source-port/native-modules-0.1.13/react-dom.js
 import { r as factory3 } from "./with-selector-ehz1dnGQ.js";
 var DOM = factory3();
 var { __DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, browser, createPortal, flushSync, preconnect, prefetchDNS, preinit, preinitModule, preload, preloadModule, requestFormReset, unstable_batchedUpdates, useFormState, useFormStatus, version: version2 } = DOM;
@@ -13689,7 +13698,7 @@ function createPopoverHandle() {
   return new PopoverHandle();
 }
 
-// work/source-port/native-modules-0.1.12/closing-positioner.js
+// work/source-port/native-modules-0.1.13/closing-positioner.js
 init_react();
 var PLACEMENT_KEYS = ["position", "top", "right", "bottom", "left", "transform"];
 function ClosingPositioner({ open: open2, style, ...props }) {
@@ -13704,7 +13713,7 @@ function renderClosingPositioner(props, state) {
   return jsx(ClosingPositioner, { ...props, open: state.open });
 }
 
-// work/source-port/native-modules-0.1.12/popover.js
+// work/source-port/native-modules-0.1.13/popover.js
 var Popover = index_parts_exports.Root;
 function PopoverTrigger3({ className, children, ...props }) {
   return jsx(index_parts_exports.Trigger, { className, "data-slot": "popover-trigger", ...props, children });
@@ -14488,16 +14497,16 @@ function createTooltipHandle() {
   return new TooltipHandle();
 }
 
-// work/source-port/native-modules-0.1.12/tooltip.js
+// work/source-port/native-modules-0.1.13/tooltip.js
 init_react();
 
-// work/source-port/native-modules-0.1.12/window-controls.js
+// work/source-port/native-modules-0.1.13/window-controls.js
 init_react();
 
-// work/source-port/native-modules-0.1.12/env.js
+// work/source-port/native-modules-0.1.13/env.js
 var isElectron = typeof document !== "undefined" && document.documentElement.classList.contains("electron");
 
-// work/source-port/native-modules-0.1.12/window-controls.js
+// work/source-port/native-modules-0.1.13/window-controls.js
 var MACOS_TITLEBAR_HEIGHT = 52;
 function getWindowControlsOverlay() {
   if (typeof navigator === "undefined") {
@@ -14520,7 +14529,7 @@ function useNativeTitlebarHeight() {
   return useSyncExternalStore(subscribeTitlebarArea, getNativeTitlebarHeight, () => 0);
 }
 
-// work/source-port/native-modules-0.1.12/tooltip.js
+// work/source-port/native-modules-0.1.13/tooltip.js
 var COLLISION_PADDING = 5;
 var TooltipProvider3 = index_parts_exports2.Provider;
 var TooltipHoverContext = createContext(null);
@@ -14562,7 +14571,7 @@ function TooltipPopup3({ className, align = "center", sideOffset = 4, side = "to
   return jsx(index_parts_exports2.Portal, { children: jsx(TooltipPositioner3, { align, anchor, side, sideOffset, children: jsx(index_parts_exports2.Popup, { className: cn("relative flex origin-(--transform-origin) rounded-md text-popover-foreground text-xs transition-[scale,opacity] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] data-ending-style:scale-98 data-starting-style:scale-98 data-ending-style:opacity-0 data-starting-style:opacity-0 data-instant:duration-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]", variant === "glass" ? "dropdown-glass shadow-xl shadow-black/25 before:hidden" : "border bg-popover not-dark:bg-clip-padding shadow-md/5", variant === "code" ? "max-w-120 wrap-anywhere text-left font-mono text-[11px] leading-relaxed" : "max-w-80 wrap-anywhere whitespace-normal leading-snug", className), "data-slot": "tooltip-popup", ...props, children: jsx("div", { className: "min-w-0 px-2 py-1", "data-slot": "tooltip-viewport", children }) }) }) });
 }
 
-// work/source-port/native-modules-0.1.12/compaction.js
+// work/source-port/native-modules-0.1.13/compaction.js
 function formatContextWindowCompactionMessage(autoCompactThreshold) {
   if (typeof autoCompactThreshold === "number" && autoCompactThreshold > 0) {
     return `Compacts automatically at about ${autoCompactThreshold.toLocaleString("en-US")} tokens.`;
@@ -14570,7 +14579,7 @@ function formatContextWindowCompactionMessage(autoCompactThreshold) {
   return "Context compacts automatically when needed.";
 }
 
-// work/source-port/native-modules-0.1.12/composer-surface.js
+// work/source-port/native-modules-0.1.13/composer-surface.js
 function Shell({ contextRow = false, className, ...props }) {
   return jsx("div", { "data-slot": "composer-shell", "data-context-row": contextRow || void 0, className: cn(
     "@container/composer-surface group/composer-surface relative isolate mx-auto w-full max-w-(--chat-content-max-width)",
@@ -14599,7 +14608,7 @@ function ContextStrip({ className, ...props }) {
 }
 var ComposerSurface = { Shell, Host, Main, ContextStrip };
 
-// work/source-port/native-modules-0.1.12/metrics.js
+// work/source-port/native-modules-0.1.13/metrics.js
 var MIN_TPS_DURATION_MS = 100;
 var MAX_REASONABLE_TTFT_MS = 36e5;
 function toEpochMs(value) {
@@ -15713,7 +15722,7 @@ function formatShortWindowLabel(window2) {
   return window2.label.length <= 8 ? window2.label : `${window2.label.slice(0, 7)}\u2026`;
 }
 
-// work/source-port/native-modules-0.1.12/cards.js
+// work/source-port/native-modules-0.1.13/cards.js
 var SEGMENT_SWATCH_CLASS = {
   sky: "bg-info",
   amber: "bg-warning",
@@ -15878,7 +15887,7 @@ function ComposerTelemetryStrip({ summary = null, contextWindow, providerInstanc
   return jsxs(ComposerSurface.ContextStrip, { "data-slot": "composer-telemetry-strip", className: "justify-between gap-2 pt-1.5 pb-0.5", children: [jsxs("div", { className: "flex min-w-0 items-center gap-1.5", children: [contextWindow ? jsx(ContextWindowControl, { usage: contextWindow, latestTurn: contextCacheTurn, sessionCacheHitPercent, sessionCacheTurnCount, turnCount, toolCallCount, skillCount, compact: false, onCompactContext, compactDisabled }) : null, liveTtftMs !== null ? jsxs("span", { "data-composer-telemetry": "live-ttft", className: "inline-flex h-5 items-center gap-1 px-1 font-mono text-2xs leading-none tabular-nums text-muted-foreground/70", children: [contextWindow ? jsx("span", { "aria-hidden": true, className: "me-0.5 text-muted-foreground/35", children: "\xB7" }) : null, jsx("span", { className: "text-muted-foreground/55", children: "\u9996\u5B57\u8017\u65F6" }), jsx("span", { children: formatLatencyMs(liveTtftMs) })] }) : null] }), summary, jsx("div", { className: "ms-auto flex shrink-0 items-center", children: jsx(SubscriptionQuotaControl, { providerInstanceId, activeModel, providers, sources, onOpenUsageLimits, onRefreshQuota, isRefreshingQuota }) })] });
 }
 
-// work/source-port/native-modules-0.1.12/summary.js
+// work/source-port/native-modules-0.1.13/summary.js
 init_react();
 function __T3TelemetryPill({ usage, liveTurn, latestTurn, turnCount, toolCallCount, cacheHitPercent, isWorking }) {
   const [, setTick] = (0, useState)(0);
@@ -15958,13 +15967,17 @@ function createNativeTelemetryReader({ deriveTurnTelemetryIndex: deriveTurnTelem
   };
 }
 
-// src/original-composer-012-entry.jsx
+// src/original-composer-013-entry.jsx
 var readTelemetry = createNativeTelemetryReader({ deriveTurnTelemetryIndex, lookupTurnTelemetry, countThreadToolCalls });
 function NativeComposerTelemetry({ projection, contextWindow, isWorking, activeRunId, providerInstanceId, activeModel, providers, sources }) {
   const data = useMemo(() => readTelemetry({ projection, contextWindow, isWorking, activeRunId }), [projection, contextWindow, isWorking, activeRunId]);
   const navigate = useNativeNavigate();
   const openLimits = useCallback(async () => {
-    const page = await import("./_chat.usage-B0MA-7bB.js");
+    try {
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+    } catch {
+    }
+    const page = await import("./_chat.usage-BSWBO1eQ.js");
     page.__t3SelectNativeLimits();
     void navigate({ to: "/usage" });
   }, [navigate]);
