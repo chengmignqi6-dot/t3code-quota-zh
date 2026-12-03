@@ -3,7 +3,7 @@
   "files": [
     {
       "path": ".gitattributes",
-      "sha256": "d711b6ba64c7208f3059111e2a74a2453348584bef1fec237198ad08befe28b9"
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
     },
     {
       "path": ".github/workflows/release.yml",
@@ -11,7 +11,7 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "8758dcc34418c8f11ee57b1899ffa609e5f94a85efcc8705cf36f32f9790dbb9"
+      "sha256": "1865dd8903c8635a42ee6f8565d1992f99ea8952f41582be57aab7b2a9dfa357"
     },
     {
       "path": "CHANGELOG.md",
@@ -23,7 +23,7 @@
     },
     {
       "path": "Check.cmd",
-      "sha256": "75aa7ec962c83ff454e88375ed37a5f463265c3dd9bce9887920fc8e7f3615a4"
+      "sha256": "76b432e8884f2ee8c6b0b05d3ef7b7d0d696e57d735922bf99d52ff471459eb5"
     },
     {
       "path": "DEVELOPMENT.md",
@@ -35,7 +35,7 @@
     },
     {
       "path": "Install.cmd",
-      "sha256": "87bf44b1b2388b66d51ec14ef25de7090ee0952940f1e2307ad42c58be519653"
+      "sha256": "aefcc3a6ba223dd990c20a11059bc5f6e53665609b38ff501cf8f704e227ce6b"
     },
     {
       "path": "LICENSE",
@@ -51,7 +51,7 @@
     },
     {
       "path": "Restore.cmd",
-      "sha256": "01e9a755d902ee608b639fc2af5130009cde992ebb41b7db161ab5204ce4f291"
+      "sha256": "6a1ba849be31032bacd91d14236b864441077ef222773bb386b17184bf41ba8b"
     },
     {
       "path": "SECURITY.md",
@@ -315,7 +315,7 @@
     },
     {
       "path": "licenses/dependencies/typescript/LICENSE.txt",
-      "sha256": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47"
+      "sha256": "a5e9f9b1575301c7a7a03508fdaa2e05a918cc17fd21c6e898096a96d6a34f61"
     },
     {
       "path": "licenses/dependencies/use-sync-external-store/LICENSE",
@@ -499,7 +499,7 @@
     },
     {
       "path": "tools/showcase/render-scenes.mjs",
-      "sha256": "f6ba0537d282a0b2e4a029b6cfb2a8c999308e2dc53d0a44d1deedbdacaa26e5"
+      "sha256": "7a6fef28d0f4aeb3c3fe152e5f62d73ef408582bda8a55d9f70c20f470b4b637"
     },
     {
       "path": "tools/showcase/showcase-lib.mjs",
