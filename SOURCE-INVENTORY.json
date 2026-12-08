@@ -10,7 +10,7 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "aa0e8d6925ac24c1282ee088c5fc63a1f55793d94a07c79b2f0388119122ec2d"
+      "sha256": "9e0f3bc702c493a21f86ccbd71c2036c67d7a6983b4041e633ca7c98d97e86bb"
     },
     {
       "path": "CHANGELOG.md",
@@ -418,7 +418,7 @@
     },
     {
       "path": "tests/native-014-port.test.mjs",
-      "sha256": "ad1a687dab7d2261b1336b2565a6c78c8a9b25488c983987fcdc342df4b8073c"
+      "sha256": "905fbb6c22686f411f1e1313f2518429cd51b52aa2b6d6256eb8817dd65f279c"
     },
     {
       "path": "tests/patch-policy.test.mjs",

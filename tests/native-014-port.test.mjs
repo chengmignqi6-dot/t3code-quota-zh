@@ -38,7 +38,7 @@ test('0.1.14 currency formatter wraps the native locale formatter',{skip:!deps||
  assert.match(code,/__t3CnyOn/);
  assert.throws(()=>adaptFormatter014(src.replace('currency:`USD`','currency:`EUR`')),/drift/);
 });
-test('0.1.14 audit refuses non-official archives',async()=>{
+test('0.1.14 audit refuses non-official archives',{skip:!deps},async()=>{
  const {auditNative014}=await import('../tools/audit-native-014-stage.mjs');
  assert.throws(()=>auditNative014(Buffer.from('not the official 0.1.14 archive')));
 });
