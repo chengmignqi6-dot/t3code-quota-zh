@@ -44,13 +44,14 @@ export function footerNative(x,y){
  const S=[];
  S.push(t(x,y,'上下文',{size:11,fill:C.muted}));
  S.push(bar(x+48,y-8,52,8,{segments:[{w:24.5,fill:C.blue},{w:0.5,fill:C.orange}]}));
- S.push(t(x+108,y,'218k/258k',{size:11.5,weight:600}));
- S.push(t(x+174,y,'84%',{size:11,fill:C.muted}));
- S.push(dot(x+206,y-4,C.faint));
- S.push(t(x+216,y,'12轮 · 工具574次 · 958词元/秒',{size:11,fill:C.muted}));
- S.push(line(x+414,y-11,x+414,y+5,{stroke:C.border}));
- S.push(t(x+428,y,'217.7K词元 · 命中99%',{size:11,fill:C.muted}));
- S.push(quotaChip(x+640,y,'周额度','61%',61));
+ S.push(t(x+108,y,'263k/1m',{size:11.5,weight:600}));
+ S.push(t(x+168,y,'25%',{size:11,fill:C.muted}));
+ S.push(dot(x+200,y-4,C.faint));
+ S.push(t(x+210,y,'20轮 · 工具357次 · 59词元/秒',{size:11,fill:C.muted}));
+ S.push(line(x+408,y-11,x+408,y+5,{stroke:C.border}));
+ S.push(t(x+422,y,'263.3K词元 · 命中96%',{size:11,fill:C.muted}));
+ S.push(quotaChip(x+566,y,'5小时','44%',44));
+ S.push(quotaChip(x+646,y,'周额度','16%',16));
  return S.join('');
 }
 export const dot=(x,y,color)=>`<circle cx="${x}" cy="${y}" r="2.1" fill="${color}"/>`;
