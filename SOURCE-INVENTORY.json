@@ -6,15 +6,15 @@
     },
     {
       "path": ".github/workflows/release.yml",
-      "sha256": "941f49c75952d7f07b7615715737fc4730799cb64e2da265c7e0dece9a9bac66"
+      "sha256": "3fbd1df50de575b2b5f85b40d3002cb2a2fe2f791abcc37dc533b827121bfc0d"
     },
     {
       "path": ".gitignore",
-      "sha256": "9e0f3bc702c493a21f86ccbd71c2036c67d7a6983b4041e633ca7c98d97e86bb"
+      "sha256": "09f1816f43a3d14268ae5369121ada9da901484886129f1c520dd56abed039f4"
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "27034bed789f05045866ce7273ce337e71f721c0fa25b5926368b8eac6119856"
+      "sha256": "c239fb1f1e9d3fe826880992c9c007f5917b068f704581e6806563dc8877e8f2"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -26,11 +26,11 @@
     },
     {
       "path": "DEVELOPMENT.md",
-      "sha256": "6fd7fea7d423f32175fa152b708bcad9760b17c5e56e4fd83f4e1f8abf632154"
+      "sha256": "d6fd7c14873449f77d603a57a374f28095cd023fecd169fa373a28bfc2d7ea03"
     },
     {
       "path": "INSTALL.md",
-      "sha256": "060c4ed2c4fc17afff52db0b09ecb828f6ee974f8015672b262644a2e9bd102c"
+      "sha256": "8a7b9957e21c31a611cb60144769188bed0604335d2ef3130137d5f274981860"
     },
     {
       "path": "Install.cmd",
@@ -42,11 +42,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "c48f52bd66e2711585fe34d82637c94371ba7a60424926cf630e0c3f998cf6e5"
+      "sha256": "0e369f802dd8aee9eecd29952b61ba4a81d56885882dfb909d1c3d09664c573f"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "sha256": "c72cb225e91ec8af4e7b098144e5e8fd47c18d167b961b3dc4fb5feadd80fd4e"
+      "sha256": "54cacd7678101c95f9b7e933e01a28296d9e9f7b75b02651b10fd599e358adec"
     },
     {
       "path": "Restore.cmd",
@@ -62,15 +62,15 @@
     },
     {
       "path": "VALIDATION.md",
-      "sha256": "24af54b0954b72885e3f039d0bc16a20b5286ebf3f166251f505e4cce72bf295"
+      "sha256": "bdd79e0d03a843af9b96115cd3afc46aac10d45e81f402b75acd693ca58caddf"
     },
     {
       "path": "docs/CREDITS.md",
-      "sha256": "c7353864f0cc0332bd971cddd9a0de62d861c4b72119b10b094195ba51eb593e"
+      "sha256": "83d556bff02ce1b433842505b41fe88df45439c4762f01f7830fb20d94f8eaa1"
     },
     {
       "path": "docs/showcase/README.md",
-      "sha256": "99f49a912b44a3efdf6712837794b44556e59312f497f660e1ff7b37a27c445f"
+      "sha256": "d0dedd3d281eb7e25a140428677625293cfca8aa20c4ae065f43a99d523850bc"
     },
     {
       "path": "docs/showcase/detail-composer.jpg",
@@ -326,27 +326,27 @@
     },
     {
       "path": "package.json",
-      "sha256": "3894e52f9f52317df2d11c56ca7f45930ca6a1d8eafebe994f02d863337d6ea1"
+      "sha256": "1b22a2a146a4af5135feb739b1caff680b09783da6300772b4bf6946a338aafb"
     },
     {
-      "path": "payload/assets/ProviderModelPicker-D5PQscdk.js",
-      "sha256": "c0114596b157191c252db566054bfa19cba3ac61f293e9ae91d4d5659610fc23"
+      "path": "payload/assets/ProviderModelPicker-B-WZxD6-.js",
+      "sha256": "1cbc51f7ef65db2de5b0a6bec2caf5cbcbcad9fe37f86c60e1862172532d665f"
     },
     {
-      "path": "payload/assets/ThreadRouteView-DndkhCBu.js",
-      "sha256": "df3bd652ba3b5045e64791252ec2fb33d332afbf9d493490feac097ff812c9f3"
+      "path": "payload/assets/ThreadRouteView-D9vnULoe.js",
+      "sha256": "233e3394d3ce0cfc1831fbc620bb479bf0711622b43e06b7bf7acc629c212850"
     },
     {
-      "path": "payload/assets/_chat.usage-BYQR0xZi.js",
-      "sha256": "32412441800823588489f8d45b875e2aabedefdb260ff7af4e68eff68d5bbfc3"
+      "path": "payload/assets/_chat.usage-C6-RD2EI.js",
+      "sha256": "d976952bb665766eb64bb31530acabdd1c62d76e97fee846f7a0bd60e0281b19"
     },
     {
-      "path": "payload/assets/issuePresentation-B5GmOMfm.js",
-      "sha256": "0468050564b7364a5f32cb39abe8990f1d3d14721ce6b10ff76de301d05b1d59"
+      "path": "payload/assets/collapsible-DDFZ63O2.js",
+      "sha256": "a59abff80c2a83e4dcd0e2e348ae4320fb5ffe5d53e0067358455162059fa6a4"
     },
     {
       "path": "payload/assets/t3-original-runtime.js",
-      "sha256": "0674d3a15d137e49867bef80e2152c0c031dc0e7578b906313d8bb38922ca771"
+      "sha256": "5c150578fdd26fb11a07408ec6b82a8b05a32edd68b7d5d5b2b934ba5243e219"
     },
     {
       "path": "payload/assets/t3-original-source.css",
@@ -354,15 +354,15 @@
     },
     {
       "path": "payload/assets/t3-original-telemetry.js",
-      "sha256": "f6327b14fec185f7378206cb844f972ea40b79a2f3dd564f0039427666faadc1"
+      "sha256": "54f50f171800ee4faa81f26b86bd882b3082de42900c2271ab0c2f43e7d0db37"
     },
     {
       "path": "payload/index.html",
-      "sha256": "a91824bf9db7cdd261fcd2f541d48da277dd11d98aece4381b34565ba0448e2b"
+      "sha256": "fcb4dec27db856bf0b5fc0ea91b4c6ddda9bf3a8ae464aec76721191c6bf9c12"
     },
     {
       "path": "payload/manifest.json",
-      "sha256": "ccb76c4245c08f4d082d0370ce608cfce31d2a909e6c11993b374382710ad329"
+      "sha256": "3136fcf3a9c30f05ea43ed460d30c857b2be959d3236d6f9338382907b6ce538"
     },
     {
       "path": "src/context-locale-zh.mjs",
@@ -389,8 +389,12 @@
       "sha256": "4b4eb219a169b739a0d2b0dd02d775bc45b3081002d4989d90d7cfb5409353a1"
     },
     {
+      "path": "src/original-composer-015-entry.jsx",
+      "sha256": "8bbaa6636dc5114e862d077e9f36aee1cc4785497c86b27be0933fdddc6971c1"
+    },
+    {
       "path": "src/original-runtime-entry.mjs",
-      "sha256": "d5cc024c175c384fe41a8e47e2f5f18072424d413e0ab8ea63222399cb998f30"
+      "sha256": "6b3dc675c15c21162db668560fe7b35c15be5c1315ee38a19b48f93e9b5acff9"
     },
     {
       "path": "src/original-summary-props.mjs",
@@ -421,6 +425,10 @@
       "sha256": "905fbb6c22686f411f1e1313f2518429cd51b52aa2b6d6256eb8817dd65f279c"
     },
     {
+      "path": "tests/native-015-port.test.mjs",
+      "sha256": "a1aed91bcfc07dfbd03e3740ec01a87bf4a4a1e4199edd9f7de8410b7c513817"
+    },
+    {
       "path": "tests/patch-policy.test.mjs",
       "sha256": "3048baca527cd8eb2f6fd1b7e9cd851809c5ff7c86ad7315a5b8e6bfcb142711"
     },
@@ -441,6 +449,10 @@
       "sha256": "44976dcb2f487099a3447d7293e9bf5f4eb1cc6686860c9a7ff9383908bd428b"
     },
     {
+      "path": "tools/audit-native-015-stage.mjs",
+      "sha256": "e639e89f9de6383140ffe09f4111953ccf309a9a08d70667630ea7d7a7d60b98"
+    },
+    {
       "path": "tools/build-native-012-source.mjs",
       "sha256": "f5facf316700c5e2518afc43b556f1bb429d80c7c22fc0ad92ceb5c9b51fdfde"
     },
@@ -453,6 +465,10 @@
       "sha256": "0e0698abc4045a3f1145c580eda5e57ea385a1a910e3846980357faec7dca684"
     },
     {
+      "path": "tools/build-native-015-source.mjs",
+      "sha256": "072e51a8248eaed1ebc025dd530caa0a107f62857b1a9d1607c09d6fce010cb2"
+    },
+    {
       "path": "tools/extract-native-012.mjs",
       "sha256": "13f0b991b64aae8dab0a0b13dbac37807377cc473116a3fc5025a76936a16283"
     },
@@ -463,6 +479,10 @@
     {
       "path": "tools/extract-native-014.mjs",
       "sha256": "71df7a49011d2aad49ee85d40e3a10122afff98ff49680e2053e8aa81f1c9c09"
+    },
+    {
+      "path": "tools/extract-native-015.mjs",
+      "sha256": "575bcbe5ccf0b77e3e3045c70ea939e4f8c21fc1709f2461d3df2f6938166941"
     },
     {
       "path": "tools/install.ps1",
@@ -479,6 +499,10 @@
     {
       "path": "tools/native-014-input-pins.json",
       "sha256": "13a681978d11ceb78464710554a37b48a0b007233297381e7c9225b03d2ad8c7"
+    },
+    {
+      "path": "tools/native-015-input-pins.json",
+      "sha256": "6c56db63c1421806f6d808e53a5f0937cb716ea35793a1a05601f402200abe0c"
     },
     {
       "path": "tools/native-quota-012-port.mjs",
@@ -542,7 +566,7 @@
     },
     {
       "path": "tools/patch-policy.mjs",
-      "sha256": "daa5fd21a424bd22ee52c2eee67bbe7d7dad3f138ab8ab8afa998511d9e708fe"
+      "sha256": "e6b68fa9333c4a75d69e02bef0ad6b4905d0d84015de043e2e3a8aeb1b587a36"
     },
     {
       "path": "tools/patch.mjs",
@@ -583,6 +607,10 @@
     {
       "path": "tools/source-0.1.14-port.mjs",
       "sha256": "5937cf811f02f108c165d17555e308e0805bfe347d8fe0b8e1f93f6f82b5a342"
+    },
+    {
+      "path": "tools/source-0.1.15-port.mjs",
+      "sha256": "e5afb7c59b42980087d2e3d28943d30cc073156ab31403a6e6ed6201f7cb86f4"
     },
     {
       "path": "tools/source-context-locale-port.mjs",
@@ -638,7 +666,7 @@
     },
     {
       "path": "tools/verify-payload.mjs",
-      "sha256": "da4ccf7bd906a4818d70132d861609a2a73aaec02ee6123a06c4966badaf57d9"
+      "sha256": "486940f588b1e8d5b1018002da71afeadc88cdb967cf1a528a2c1fa5a50ab707"
     },
     {
       "path": "vendor/nanami-telemetry-d1bb533/LICENSE",

@@ -1,5 +1,15 @@
 # 更新记录
 
+## 1.4.0 — 2026-12-09
+
+适配 T3 Code 0.1.15：
+
+- rolldown 多分块重建：组合器 Shell 缓存 872→880，导航钩子改取 collapsible 分块的 oS。
+- 模型选择器行缓存 99→101、extraData 增加 quotaEntries；因 0.1.15 行对象不含额度，徽标改由底栏同步的 provider/source 上下文解析（instanceId + 显示名回退）。
+- 用量页 ¥/$ 切换注入 Mt 头部组（刷新按钮前），偏好读写为 hr/gr；切换后视图自动重载一次以避开金额记忆化缓存。
+- 金额格式器在 collapsible 分块（Y/gY），继续包裹原生 locale formatter。
+- 原始 / 补丁 / app.asar 三个哈希与 payload 八个文件同步更新。
+
 ## 1.3.0 — 2026-12-08
 
 适配 T3 Code 0.1.14：

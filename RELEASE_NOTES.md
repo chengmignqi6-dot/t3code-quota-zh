@@ -1,17 +1,17 @@
-# v1.3.0 — T3 Code 0.1.14 适配
+# v1.4.0 — T3 Code 0.1.15 适配
 
-- **适配版本**：Windows T3 Code **0.1.14**（上游提交 `c0eed7328db2`）。
-- **下载**：`t3code-quota-zh-1.3.0-windows.zip`（见下方 Assets），含 `SHA256SUMS.txt`。
+- **适配版本**：Windows T3 Code **0.1.15**（上游提交 `4a68c84103da`）。
+- **下载**：`t3code-quota-zh-1.4.0-windows.zip`（见下方 Assets），含 `SHA256SUMS.txt`。
 - **系统**：Windows；安装/恢复写操作仅 Windows。
-- **旧版**：0.1.13 用 v1.2.0，0.1.12 用 v1.1.3，0.1.11 用 v1.0.0；本版只接受 0.1.14 官方构建。
+- **旧版**：0.1.14 用 v1.3.0，0.1.13 用 v1.2.0，0.1.12 用 v1.1.3；本版只接受 0.1.15 官方构建。
 
 ## 本版变化
 
-- **上游把 Antigravity 额度接回原生**：0.1.14 起官方数据里重新带出 Antigravity 的 5 小时 / 周额度窗口。底栏、额度弹层、模型选择器徽标都直接读这份数据，`5小时` 与 `周额度` 并列显示，两个 Antigravity 实例各自取自己的窗口，不互相套用。
-- **官方界面已是中文**：0.1.14 自带 `zh` 语言包，本补丁删掉了原生中文化变换和原生额度页改写；补丁目标从 **10 个前端文件缩到 8 个**，后端字节与 ASAR 元数据继续不动。
-- **锚点重绑**：组合器缓存 885→893；模型选择器行缓存 99→101、列表 `extraData` 增加 `quotaEntries`；导航钩子改从 `issuePresentation` 分块取（`useParams` 里同名导出已不是导航）；主样式迁到 `themeResolver-*.css` 后图层顺序（properties/theme/base/clerk/components/utilities）原样保留。
-- **费用页 ¥ / $ 切换**：保留紧凑货币切换。0.1.14 把金额格式化结果记忆在组件缓存里，切换货币时视图会自动重载一次，避免出现「顶部总额还是旧币种、明细已换算」的半更新状态。
-- **「全部额度」**：仍然先关闭额度弹层，再设置原生 `metric:"limits"` 偏好进入「限制」页；0.1.14 原生限制页已能显示 Antigravity 的池与实例，本补丁不再改写它。
+- **重新绑定 rolldown 分块**：0.1.15 的前端改成 rolldown 多分块打包。组合器在 `ThreadRouteView` 内（Shell 调用 `Y0.Shell,{contextRow:af,children:[tv,iv]}`），遥测条插在卡片与底行之间，memo 缓存 872→880；导航钩子改从 `collapsible-DDFZ63O2.js` 的 `oS` 导出取得。
+- **模型选择器徽标**：行缓存 99→101，列表 `extraData` 增加 `quotaEntries`。0.1.15 的选择器行对象不再带额度，因此徽标改为从底栏同步的 `providers/sources` 上下文解析：Codex 两行 `3%`，Antigravity 实例一 `4%`、实例二 `0%`，按 `instanceId`（回退显示名）匹配，两个实例不混排。
+- **Antigravity 额度**：继续直接使用 0.1.15 原生返回的数据，底栏并列显示 `5小时` 与 `周额度`（实测 `5小时 100% · 周额度 4%`），不造数、不跨实例套用。
+- **用量页**：头部组为 `Mt`（`children:[h,C,D]`），¥/$ 切换注入到刷新按钮前；偏好读写函数 `hr/gr`，`__t3SelectNativeLimits` 通过 `gr({...hr(),metric:"limits"})` 进入原生限制页。切换货币后视图自动重载一次，避免原生金额记忆化缓存造成半更新。
+- **金额格式器**：位于 `collapsible-DDFZ63O2.js`（USD `fY`、工厂 `gY`），包裹后仍服务全站金额；实测 `¥7,122.04` 与 `US$982.35` 整页一致。
 - 三个哈希（原版 / 补丁 / app.asar）与 8 个前端文件全部更新；后端字节、元数据与 ASAR integrity 审计通过。
 
 ## 安装
@@ -27,9 +27,9 @@
 
 | 文件 | SHA-256 |
 |---|---|
-| 官方 server.asar（0.1.14） | `c4f39ab47fbef6984e504ccddbdeb40d85e00d9b3464bb0d9265e172df6b2836` |
-| app.asar（0.1.14） | `a914af8189fa8b8551cff87979893203229ebb9e273f77ca101ba76e94528545` |
-| 补丁后 server.asar | `0adfcb490d13626ec74f637fce9282e25c988309d87061c173edbd07f5166fd6` |
+| 官方 server.asar（0.1.15） | `e0c9ff753abdf81218420c8986fda712ac1501a7c69c26bbd10639d539e93c56` |
+| app.asar（0.1.15） | `8a97d78684dc8fbf646996f03b683481e60795c9991a3ab59e10bd1659e1d205` |
+| 补丁后 server.asar | `3d1bb38410cdfb73c85fcd663ddca29ed1d4de79c69351c0797e7eb745470b90` |
 
 ## 已知边界
 

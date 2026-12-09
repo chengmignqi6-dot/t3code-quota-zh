@@ -43,7 +43,7 @@ function createCurrencyStore(storage2) {
   });
 }
 
-// work/source-port/native-modules-0.1.14/burn.js
+// work/source-port/native-modules-0.1.15/burn.js
 function getLang() {
   return "en";
 }
@@ -143,7 +143,7 @@ function computeBurnForecast(poolOrWin, nowInput) {
   };
 }
 
-// work/source-port/native-modules-0.1.14/quota-math.js
+// work/source-port/native-modules-0.1.15/quota-math.js
 var WINDOW_LABELS_ZH = {
   "Session": "\u5F53\u524D\u4F1A\u8BDD",
   "Weekly": "\u6BCF\u5468\u989D\u5EA6",
@@ -388,7 +388,7 @@ function buildTopbarPills(providers, nowInput) {
   return pills;
 }
 
-// work/source-port/native-modules-0.1.14/topbar-popover.js
+// work/source-port/native-modules-0.1.15/topbar-popover.js
 function getLang3() {
   return "en";
 }
@@ -557,6 +557,11 @@ function guardedQuotaFunctions(originalQuota, originalPills) {
   };
 }
 
+// work/source-port/native-modules-0.1.15/shared.js
+var MINUTE = 6e4;
+var HOUR = 60 * MINUTE;
+var DAY = 24 * HOUR;
+
 // src/original-runtime-entry.mjs
 if (globalThis.__t3QuotaUi !== void 0) throw new Error("Unexpected quota runtime: refusing to replace it");
 var storage;
@@ -565,6 +570,19 @@ try {
 } catch {
 }
 var store = createCurrencyStore(storage);
+var quotaContext = { providers: [], sources: [] };
+function setQuotaContext(providers, sources) {
+  quotaContext = { providers: Array.isArray(providers) ? providers : [], sources: Array.isArray(sources) ? sources : [] };
+}
+function getModelQuotaForInstance(instanceId, modelSlug, nowInput, providerName) {
+  const norm = (value) => String(value ?? "").replace(/[-_]/g, "").toLowerCase();
+  let entry = quotaContext.providers.find((provider) => provider.instanceId === instanceId);
+  if (!entry && instanceId) entry = quotaContext.providers.find((provider) => norm(provider.instanceId) === norm(instanceId));
+  if (!entry && providerName) entry = quotaContext.providers.find((provider) => norm(provider.displayName) === norm(providerName));
+  if (!entry) return null;
+  const now = Number.isFinite(nowInput) ? nowInput : Date.now();
+  return getProviderQuota(entry, modelSlug, now);
+}
 function nativeBurnForecast(pool, nowInput) {
   const now = Number.isFinite(nowInput) ? nowInput : Date.now();
   const window2 = Array.isArray(pool?.columns) ? pool.columns.find((column) => column?.window)?.window : pool;
@@ -574,4 +592,4 @@ function nativeBurnForecast(pool, nowInput) {
   }
   return computeBurnForecast(pool, nowInput);
 }
-Object.defineProperty(globalThis, "__t3QuotaUi", { value: Object.freeze({ ...store, showTopbarQuotaPopover, closeTopbarQuotaPopover, computeBurnForecast: nativeBurnForecast, ...guardedQuotaFunctions(getProviderQuota, buildTopbarPills) }), configurable: false });
+Object.defineProperty(globalThis, "__t3QuotaUi", { value: Object.freeze({ ...store, setQuotaContext, getModelQuotaForInstance, showTopbarQuotaPopover, closeTopbarQuotaPopover, computeBurnForecast: nativeBurnForecast, ...guardedQuotaFunctions(getProviderQuota, buildTopbarPills) }), configurable: false });

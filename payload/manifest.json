@@ -1,45 +1,45 @@
 {
   "formatVersion": 1,
-  "t3Version": "0.1.14",
-  "nativeCommit": "c0eed7328db2",
-  "originalServerSha256": "c4f39ab47fbef6984e504ccddbdeb40d85e00d9b3464bb0d9265e172df6b2836",
-  "desktopSha256": "a914af8189fa8b8551cff87979893203229ebb9e273f77ca101ba76e94528545",
-  "patchedServerSha256": "0adfcb490d13626ec74f637fce9282e25c988309d87061c173edbd07f5166fd6",
+  "t3Version": "0.1.15",
+  "nativeCommit": "4a68c84103da",
+  "originalServerSha256": "e0c9ff753abdf81218420c8986fda712ac1501a7c69c26bbd10639d539e93c56",
+  "desktopSha256": "8a97d78684dc8fbf646996f03b683481e60795c9991a3ab59e10bd1659e1d205",
+  "patchedServerSha256": "3d1bb38410cdfb73c85fcd663ddca29ed1d4de79c69351c0797e7eb745470b90",
   "files": [
     {
       "path": "apps/server/dist/client/index.html",
       "file": "index.html",
-      "sha256": "a91824bf9db7cdd261fcd2f541d48da277dd11d98aece4381b34565ba0448e2b"
+      "sha256": "fcb4dec27db856bf0b5fc0ea91b4c6ddda9bf3a8ae464aec76721191c6bf9c12"
     },
     {
       "path": "apps/server/dist/client/assets/t3-original-telemetry.js",
       "file": "assets/t3-original-telemetry.js",
-      "sha256": "f6327b14fec185f7378206cb844f972ea40b79a2f3dd564f0039427666faadc1"
+      "sha256": "54f50f171800ee4faa81f26b86bd882b3082de42900c2271ab0c2f43e7d0db37"
     },
     {
       "path": "apps/server/dist/client/assets/t3-original-runtime.js",
       "file": "assets/t3-original-runtime.js",
-      "sha256": "0674d3a15d137e49867bef80e2152c0c031dc0e7578b906313d8bb38922ca771"
+      "sha256": "5c150578fdd26fb11a07408ec6b82a8b05a32edd68b7d5d5b2b934ba5243e219"
     },
     {
-      "path": "apps/server/dist/client/assets/ThreadRouteView-DndkhCBu.js",
-      "file": "assets/ThreadRouteView-DndkhCBu.js",
-      "sha256": "df3bd652ba3b5045e64791252ec2fb33d332afbf9d493490feac097ff812c9f3"
+      "path": "apps/server/dist/client/assets/ThreadRouteView-D9vnULoe.js",
+      "file": "assets/ThreadRouteView-D9vnULoe.js",
+      "sha256": "233e3394d3ce0cfc1831fbc620bb479bf0711622b43e06b7bf7acc629c212850"
     },
     {
-      "path": "apps/server/dist/client/assets/ProviderModelPicker-D5PQscdk.js",
-      "file": "assets/ProviderModelPicker-D5PQscdk.js",
-      "sha256": "c0114596b157191c252db566054bfa19cba3ac61f293e9ae91d4d5659610fc23"
+      "path": "apps/server/dist/client/assets/ProviderModelPicker-B-WZxD6-.js",
+      "file": "assets/ProviderModelPicker-B-WZxD6-.js",
+      "sha256": "1cbc51f7ef65db2de5b0a6bec2caf5cbcbcad9fe37f86c60e1862172532d665f"
     },
     {
-      "path": "apps/server/dist/client/assets/_chat.usage-BYQR0xZi.js",
-      "file": "assets/_chat.usage-BYQR0xZi.js",
-      "sha256": "32412441800823588489f8d45b875e2aabedefdb260ff7af4e68eff68d5bbfc3"
+      "path": "apps/server/dist/client/assets/_chat.usage-C6-RD2EI.js",
+      "file": "assets/_chat.usage-C6-RD2EI.js",
+      "sha256": "d976952bb665766eb64bb31530acabdd1c62d76e97fee846f7a0bd60e0281b19"
     },
     {
-      "path": "apps/server/dist/client/assets/issuePresentation-B5GmOMfm.js",
-      "file": "assets/issuePresentation-B5GmOMfm.js",
-      "sha256": "0468050564b7364a5f32cb39abe8990f1d3d14721ce6b10ff76de301d05b1d59"
+      "path": "apps/server/dist/client/assets/collapsible-DDFZ63O2.js",
+      "file": "assets/collapsible-DDFZ63O2.js",
+      "sha256": "a59abff80c2a83e4dcd0e2e348ae4320fb5ffe5d53e0067358455162059fa6a4"
     },
     {
       "path": "apps/server/dist/client/assets/t3-original-source.css",
