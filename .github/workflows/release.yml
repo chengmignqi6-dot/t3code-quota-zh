@@ -1,11 +1,13 @@
 name: Validate and release
 on:
   push:
-    branches: [main]
     tags: ['v*']
   pull_request:
 permissions:
   contents: read
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   validate:
     runs-on: windows-latest
